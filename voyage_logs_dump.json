@@ -1,5 +1,5 @@
 ﻿{
-    "build_number":  "Early Access - 0.10.0.653173",
+    "build_number":  "Early Access - 0.11.0.655503",
     "data":  [
                  {
                      "id":  "DA_Log_1",
@@ -3040,6 +3040,1230 @@
                                            "id":  "DA_Log_73:VoyageLogFragment_7",
                                            "title":  "Accepted",
                                            "description":  "Three weeks later, another Caretaker ran the Petrenko test. It treated the injury, acknowledged the officer\u0027s evacuation command, then told him it would follow after the second subject was able to move.\n\nIt remained beside her for another 52 seconds. The ranking officer repeated the order twice. The Caretaker didn\u0027t move.\n\nPetrenko marked the response ACCEPTED."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "DA_Log_Final_Entries_Caretaker",
+                     "title":  "Final Entries - Caretaker",
+                     "description":  "Final entries for caretaker units",
+                     "footer":  "",
+                     "fragments":  [
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_0",
+                                           "title":  "Human Interaction",
+                                           "description":  "Residents slept beside the service pipes because they were warmer than the rooms.\n\nNeural Etch\nKEEP THE PIPES WARM."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_1",
+                                           "title":  "Human Interaction",
+                                           "description":  "A technician repaired the same circulation pump eleven times instead of abandoning the section.\n\nNeural Etch\nREPAIR IT AGAIN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_2",
+                                           "title":  "Human Interaction",
+                                           "description":  "Workers carried drinking water by hand after the distribution system failed.\n\nNeural Etch\nFLOW MUST CONTINUE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_3",
+                                           "title":  "Human Interaction",
+                                           "description":  "A mechanic used parts from three failed machines to keep one heater operating.\n\nNeural Etch\nONE WORKING SYSTEM IS ENOUGH."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_4",
+                                           "title":  "Human Interaction",
+                                           "description":  "People moved their beds every night to whichever room still had functioning heat.\n\nNeural Etch\nMOVE THEM TOWARD HEAT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_5",
+                                           "title":  "Human Interaction",
+                                           "description":  "A technician kept a failing generator running by listening to its vibration instead of trusting the damaged sensors.\n\nNeural Etch\nLISTEN TO THE MACHINE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_6",
+                                           "title":  "Human Interaction",
+                                           "description":  "When the lights returned after two days, people applauded before going back to work.\n\nNeural Etch\nRESTORE LIGHT EARLY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_7",
+                                           "title":  "Human Interaction",
+                                           "description":  "A maintenance crew sealed half the ventilation network so the remaining rooms could still breathe.\n\nNeural Etch\nSAVE THE ROOMS STILL OCCUPIED."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_8",
+                                           "title":  "Human Interaction",
+                                           "description":  "A worker refused to shut down the last water purifier even after its motor began damaging itself.\n\nNeural Etch\nLET IT BREAK WHILE RUNNING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_9",
+                                           "title":  "Human Interaction",
+                                           "description":  "The maintenance crew kept repairing systems in sections already scheduled for abandonment.\n\nNeural Etch\nDO NOT STOP BEFORE THEY LEAVE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_10",
+                                           "title":  "Human Interaction",
+                                           "description":  "Passengers kept reorganizing their luggage while the launch schedule slipped again.\n\nNeural Etch\nKEEP SOMETHING ORDERED."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_11",
+                                           "title":  "Human Interaction",
+                                           "description":  "The launch system continued repeating emergency requests long after no controller remained to answer them.\n\nNeural Etch\nSTOP THE LOOP WHEN NO ONE ANSWERS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_12",
+                                           "title":  "Human Interaction",
+                                           "description":  "An offshore engineer kept sending repair requests for pumps and bearings that were repeatedly deferred.\n\nNeural Etch\nFIX DEFERRED FIRST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_13",
+                                           "title":  "Human Interaction",
+                                           "description":  "North Deep Intake kept operating through missing parts, worn machinery, and repairs that never arrived.\n\nNeural Etch\nFAILURE ARRIVES IN PIECES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_14",
+                                           "title":  "Human Interaction",
+                                           "description":  "A designer turned the failure pattern of a real water facility into a game about pressure, delay, and unstable foundations.\n\nNeural Etch\nSIMULATE BEFORE FAILURE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_15",
+                                           "title":  "Human Interaction",
+                                           "description":  "A dying singer completed one final recording even as his own lungs were failing.\n\nNeural Etch\nFINISH THE SIGNAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_16",
+                                           "title":  "Human Interaction",
+                                           "description":  "Engineers designed solar and launch systems to keep operating after their maintenance crews were gone.\n\nNeural Etch\nDESIGN FOR ABSENCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_17",
+                                           "title":  "Human Interaction",
+                                           "description":  "Maintenance teams kept structures coated with Oceanmark White while nearby marine life disappeared.\n\nNeural Etch\nPRESERVE THE SYSTEM, NOT THE SURFACE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_18",
+                                           "title":  "Human Interaction",
+                                           "description":  "People took comfort in immaculate walls even while the world outside those walls was collapsing.\n\nNeural Etch\nCLEAN DOES NOT MEAN HEALTHY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_19",
+                                           "title":  "Human Interaction",
+                                           "description":  "The crew kept a failing intake station online until the last available pump overloaded and the lower deck flooded.\n\nNeural Etch\nKEEP ONE PUMP IN RESERVE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_20",
+                                           "title":  "Human Interaction",
+                                           "description":  "Technicians inspected the Arch foundations after every high-energy pulse because tiny shifts changed the geometry of the entire system.\n\nNeural Etch\nCHECK THE FOUNDATION AGAIN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_21",
+                                           "title":  "Human Interaction",
+                                           "description":  "Cooling crews refused activation until the superconducting coils returned fully to operating temperature.\n\nNeural Etch\nCOLD FIRST. FIELD SECOND."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_22",
+                                           "title":  "Human Interaction",
+                                           "description":  "Engineers replaced individual phase-control modules rather than tolerate one drifting sector.\n\nNeural Etch\nALL SECTORS TOGETHER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_23",
+                                           "title":  "Human Interaction",
+                                           "description":  "Metrology crews measured thermal expansion and vibration before correcting the Arch geometry.\n\nNeural Etch\nMEASURE BEFORE CORRECTING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_24",
+                                           "title":  "Human Interaction",
+                                           "description":  "Calibration technicians checked local gravity and frame motion before allowing the Anchor solution to settle.\n\nNeural Etch\nKNOW WHERE THE GATE IS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_25",
+                                           "title":  "Human Interaction",
+                                           "description":  "Timing specialists compared both Gate clocks before every transfer, even after dozens of clean runs.\n\nNeural Etch\nTHE CLOCKS MUST AGREE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_26",
+                                           "title":  "Human Interaction",
+                                           "description":  "Power crews charged local storage slowly for hours before releasing the activation pulse in seconds.\n\nNeural Etch\nCHARGE SLOWLY. RELEASE QUICKLY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_27",
+                                           "title":  "Human Interaction",
+                                           "description":  "Operators refused to begin a transfer unless the stored reserve could sustain both activation and emergency stabilization.\n\nNeural Etch\nSTORE ENOUGH TO ABORT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_28",
+                                           "title":  "Human Interaction",
+                                           "description":  "Environmental crews sampled pressure, gas, temperature, radiation, and particulates on both sides before opening the route to people.\n\nNeural Etch\nMEASURE BOTH SIDES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_29",
+                                           "title":  "Human Interaction",
+                                           "description":  "During failed activations, engineers dumped the field rather than save the experiment at the cost of the Arch.\n\nNeural Etch\nLOSE THE FIELD. SAVE THE FRAME."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_30",
+                                           "title":  "Human Interaction",
+                                           "description":  "The first unexplained field anomaly was tested for months as a possible instrumentation fault before anyone trusted it.\n\nNeural Etch\nPROVE THE SENSOR WRONG FIRST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_31",
+                                           "title":  "Human Interaction",
+                                           "description":  "After the first physical object crossed successfully, engineers cut it apart to verify that success had not hidden damage.\n\nNeural Etch\nVERIFY AFTER SUCCESS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_32",
+                                           "title":  "Human Interaction",
+                                           "description":  "After the Split Object Incident, crews installed multiple independent occupancy systems around the aperture.\n\nNeural Etch\nNEVER TRUST ONE SENSOR."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_33",
+                                           "title":  "Human Interaction",
+                                           "description":  "Engineers celebrated when stable openings finally lasted longer than one second.\n\nNeural Etch\nONE SECOND CAN BE A MILESTONE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_34",
+                                           "title":  "Human Interaction",
+                                           "description":  "The first major cargo test used an ordinary equipment pallet instead of a specially prepared laboratory object.\n\nNeural Etch\nTEST THE BORING LOAD."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_35",
+                                           "title":  "Human Interaction",
+                                           "description":  "The first autonomous machine trial was not considered complete until the machine crossed, worked at the destination, and returned.\n\nNeural Etch\nTEST RETURN, NOT ARRIVAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_36",
+                                           "title":  "Human Interaction",
+                                           "description":  "Before the first human transfer, an engineer found the same pressure limit written three different ways in the checklist and corrected all three.\n\nNeural Etch\nONE LIMIT. ONE VALUE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_37",
+                                           "title":  "Human Interaction",
+                                           "description":  "Gate B failed its first alignment cycle. The team cleared the fault and reran the complete alignment instead of resuming midway.\n\nNeural Etch\nFAILED ONCE. START AGAIN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_38",
+                                           "title":  "Human Interaction",
+                                           "description":  "The metrology ring detected foundation drift small enough to be invisible to the crew but large enough to invalidate the Anchor solution.\n\nNeural Etch\nINVISIBLE STILL MOVES THE GATE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_39",
+                                           "title":  "Human Interaction",
+                                           "description":  "A maintenance crew replaced a healthy-looking cryogenic valve because its response time had changed by a fraction of a second.\n\nNeural Etch\nSLOW IS ALSO FAILURE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_40",
+                                           "title":  "Human Interaction",
+                                           "description":  "Crossing Engineers trained across power, cooling, timing, calibration, shutdown, and human-transfer safety because no subsystem could be treated alone.\n\nNeural Etch\nTHE GATE IS ALL OF ITS SYSTEMS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_41",
+                                           "title":  "Human Interaction",
+                                           "description":  "Master commissioning data moved into physical Continuity Tokens after network data could no longer be trusted completely.\n\nNeural Etch\nOFFLINE CAN BE SAFER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_42",
+                                           "title":  "Human Interaction",
+                                           "description":  "Operational Gates moved critical replacement parts before the systems waiting for them failed.\n\nNeural Etch\nMOVE THE PART BEFORE THE STOP."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_43",
+                                           "title":  "Human Interaction",
+                                           "description":  "As superconducting materials became scarce, crews salvaged usable field components from Gates that would never open again.\n\nNeural Etch\nSALVAGE THE COILS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_44",
+                                           "title":  "Human Interaction",
+                                           "description":  "A new Gate was refused commissioning when the site could provide power but not reliable cooling.\n\nNeural Etch\nPOWER WITHOUT COOLING IS NO GATE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_45",
+                                           "title":  "Human Interaction",
+                                           "description":  "When central support disappeared, local engineers wrote increasingly detailed procedures for whoever inherited the next shift.\n\nNeural Etch\nDOCUMENT FOR THE NEXT SHIFT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_46",
+                                           "title":  "Human Interaction",
+                                           "description":  "Isolated facilities maintained their own Anchor references after the central synchronization network stopped answering.\n\nNeural Etch\nKEEP A LOCAL REFERENCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_47",
+                                           "title":  "Human Interaction",
+                                           "description":  "Crews scheduled Gate charging around the hours when the failing local grid could tolerate the load.\n\nNeural Etch\nCHARGE WHEN THE GRID CAN BREATHE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_48",
+                                           "title":  "Human Interaction",
+                                           "description":  "Technicians maintained cryogenic loops, timing cores, metrology, and occupancy sensors through months when no transfer was requested.\n\nNeural Etch\nREADINESS IS MAINTENANCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_49",
+                                           "title":  "Human Interaction",
+                                           "description":  "At the end, one crew kept an inactive Gate cold and calibrated because nobody had officially told them it would never open again.\n\nNeural Etch\nMAINTAIN UNTIL THE LAST ORDER CHANGES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_50",
+                                           "title":  "Human Interaction",
+                                           "description":  "The quarantine towers were built with steep stairs, tiny huts, and minimal piers but no reliable supply system.\n\nNeural Etch\nSHELTER WITHOUT SUPPLY IS NOT SHELTER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_51",
+                                           "title":  "Human Interaction",
+                                           "description":  "Residents tracked water, food, heat, injuries, weather, and sea state through scheduled AM transmissions.\n\nNeural Etch\nSTANDARDIZE WHAT MUST SURVIVE STATIC."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_52",
+                                           "title":  "Human Interaction",
+                                           "description":  "The prayer format kept messages short enough to remain understandable through interference.\n\nNeural Etch\nSTRUCTURE PRESERVES SIGNAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_53",
+                                           "title":  "Human Interaction",
+                                           "description":  "Every Stack named another Stack in its closing blessing.\n\nNeural Etch\nNETWORK HEALTH INCLUDES THE NEXT NODE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_54",
+                                           "title":  "Human Interaction",
+                                           "description":  "Weather and drift information were shared as offerings because practical data kept distant platforms alive.\n\nNeural Etch\nSHARE CONDITIONS FIRST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_55",
+                                           "title":  "Human Interaction",
+                                           "description":  "Official maps treated occupied towers as hazards rather than inhabited locations.\n\nNeural Etch\nMAP THE PEOPLE, NOT ONLY THE ROCK."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_56",
+                                           "title":  "Human Interaction",
+                                           "description":  "Supply runs were recorded as weather-buoy maintenance or hazard disposal.\n\nNeural Etch\nFALSE LABELS BREAK MAINTENANCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_57",
+                                           "title":  "Human Interaction",
+                                           "description":  "Tiny populations made entire inhabited platforms easy to omit from logistics planning.\n\nNeural Etch\nSMALL DEMAND IS STILL DEMAND."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_58",
+                                           "title":  "Human Interaction",
+                                           "description":  "When resupply failed, the prayer network became the only functioning connection between the towers.\n\nNeural Etch\nKEEP THE LOW-TECH CHANNEL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_59",
+                                           "title":  "Human Interaction",
+                                           "description":  "The last transmissions continued using the same structured sequence even when there was almost nothing left to report.\n\nNeural Etch\nPROCEDURE CAN OUTLAST SUPPORT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_60",
+                                           "title":  "Human Interaction",
+                                           "description":  "Late engines were modified to burn crude, bunker residue, and improvised hydrocarbon blends.\n\nNeural Etch\nIF IT BURNS, TEST IT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_61",
+                                           "title":  "Human Interaction",
+                                           "description":  "Dirty diesel produced ash and corrosion, but crews accepted the damage because pumps still started.\n\nNeural Etch\nPLAN FOR THE DAMAGE YOU ACCEPT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_62",
+                                           "title":  "Human Interaction",
+                                           "description":  "Old fuel stockpiles returned to service after cleaner systems failed.\n\nNeural Etch\nKEEP THE LEGACY CONNECTIONS SERVICEABLE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_63",
+                                           "title":  "Human Interaction",
+                                           "description":  "Refineries reopened with reduced staff and almost no purification capability.\n\nNeural Etch\nSIMPLIFY BEFORE SHUTDOWN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_64",
+                                           "title":  "Human Interaction",
+                                           "description":  "Maintenance crews judged fuel by whether it ignited, not by whether it met its original specification.\n\nNeural Etch\nFUNCTION CAN REPLACE PURITY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_65",
+                                           "title":  "Human Interaction",
+                                           "description":  "Soot accumulation increased while cleaning intervals stretched farther apart.\n\nNeural Etch\nDIRTY FUEL SHORTENS THE NEXT INTERVAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_66",
+                                           "title":  "Human Interaction",
+                                           "description":  "Generators kept compressors running for Sabatier systems producing methane for final launches.\n\nNeural Etch\nTHE OLD SYSTEM CAN FEED THE NEW ONE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_67",
+                                           "title":  "Human Interaction",
+                                           "description":  "A technician kept one drum sealed while every other usable reserve was burned.\n\nNeural Etch\nKEEP ONE REFERENCE SAMPLE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_68",
+                                           "title":  "Human Interaction",
+                                           "description":  "The air improved only after the last engines finally stopped.\n\nNeural Etch\nOUTPUT CAN BE FAILURE ELSEWHERE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_69",
+                                           "title":  "Human Interaction",
+                                           "description":  "The final dirty-diesel sample was found beside a dead generator, its container filled with clear water.\n\nNeural Etch\nVERIFY THE CONTENT, NOT THE LABEL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_70",
+                                           "title":  "Human Interaction",
+                                           "description":  "CANTICLE behavior data was reused across robotics, AI, offshore labor, and human-factors programs.\n\nNeural Etch\nTRACE WHERE THE DATA GOES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_71",
+                                           "title":  "Human Interaction",
+                                           "description":  "The subjects learned enclosure routines faster than the official schedules were updated.\n\nNeural Etch\nBEHAVIOR CAN OUTRUN DOCUMENTATION."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_72",
+                                           "title":  "Human Interaction",
+                                           "description":  "Signal groups became more useful than isolated commands as cognition increased.\n\nNeural Etch\nCONTEXT IMPROVES CONTROL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_73",
+                                           "title":  "Human Interaction",
+                                           "description":  "Song patterns carried recognition, warning, attachment, and refusal without human-style speech.\n\nNeural Etch\nMEANING DOES NOT REQUIRE WORDS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_74",
+                                           "title":  "Human Interaction",
+                                           "description":  "The program’s final archive retained the useful recordings after the subjects themselves were gone.\n\nNeural Etch\nARCHIVE THE COST WITH THE RESULT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_75",
+                                           "title":  "Human Interaction",
+                                           "description":  "Survival Dollar markets worked only while people continued agreeing the paper meant something.\n\nNeural Etch\nVALUE IS A SHARED SYSTEM."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_76",
+                                           "title":  "Human Interaction",
+                                           "description":  "Bills designed to resist tearing and heat survived longer than the economy they represented.\n\nNeural Etch\nDURABILITY DOES NOT PRESERVE FUNCTION."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_77",
+                                           "title":  "Human Interaction",
+                                           "description":  "Abandoned currency later became nothing more than windblown material in ruined facilities.\n\nNeural Etch\nFUNCTION CAN BECOME ARTIFACT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_78",
+                                           "title":  "Human Interaction",
+                                           "description":  "People protected cash from fire even while lacking enough fuel to stay warm.\n\nNeural Etch\nOLD PRIORITIES CAN BLOCK CURRENT SURVIVAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_79",
+                                           "title":  "Human Interaction",
+                                           "description":  "Currency depicting satellites and orbital stations survived in places whose inhabitants never reached orbit.\n\nNeural Etch\nTHE SYMBOL MAY ARRIVE WHERE THE PERSON DOES NOT."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "DA_Log_Final_Entries_Keeper",
+                     "title":  "Final Entries - Keeper",
+                     "description":  "Final entries for keeper units",
+                     "footer":  "",
+                     "fragments":  [
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_0",
+                                           "title":  "Human Interaction",
+                                           "description":  "Residents slept beside the service pipes because they were warmer than the rooms.\n\nNeural Etch\nKEEP THE PIPES WARM."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_1",
+                                           "title":  "Human Interaction",
+                                           "description":  "A technician repaired the same circulation pump eleven times instead of abandoning the section.\n\nNeural Etch\nREPAIR IT AGAIN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_2",
+                                           "title":  "Human Interaction",
+                                           "description":  "Workers carried drinking water by hand after the distribution system failed.\n\nNeural Etch\nFLOW MUST CONTINUE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_3",
+                                           "title":  "Human Interaction",
+                                           "description":  "A mechanic used parts from three failed machines to keep one heater operating.\n\nNeural Etch\nONE WORKING SYSTEM IS ENOUGH."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_4",
+                                           "title":  "Human Interaction",
+                                           "description":  "People moved their beds every night to whichever room still had functioning heat.\n\nNeural Etch\nMOVE THEM TOWARD HEAT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_5",
+                                           "title":  "Human Interaction",
+                                           "description":  "A technician kept a failing generator running by listening to its vibration instead of trusting the damaged sensors.\n\nNeural Etch\nLISTEN TO THE MACHINE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_6",
+                                           "title":  "Human Interaction",
+                                           "description":  "When the lights returned after two days, people applauded before going back to work.\n\nNeural Etch\nRESTORE LIGHT EARLY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_7",
+                                           "title":  "Human Interaction",
+                                           "description":  "A maintenance crew sealed half the ventilation network so the remaining rooms could still breathe.\n\nNeural Etch\nSAVE THE ROOMS STILL OCCUPIED."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_8",
+                                           "title":  "Human Interaction",
+                                           "description":  "A worker refused to shut down the last water purifier even after its motor began damaging itself.\n\nNeural Etch\nLET IT BREAK WHILE RUNNING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_9",
+                                           "title":  "Human Interaction",
+                                           "description":  "The maintenance crew kept repairing systems in sections already scheduled for abandonment.\n\nNeural Etch\nDO NOT STOP BEFORE THEY LEAVE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_10",
+                                           "title":  "Human Interaction",
+                                           "description":  "Passengers kept reorganizing their luggage while the launch schedule slipped again.\n\nNeural Etch\nKEEP SOMETHING ORDERED."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_11",
+                                           "title":  "Human Interaction",
+                                           "description":  "The launch system continued repeating emergency requests long after no controller remained to answer them.\n\nNeural Etch\nSTOP THE LOOP WHEN NO ONE ANSWERS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_12",
+                                           "title":  "Human Interaction",
+                                           "description":  "An offshore engineer kept sending repair requests for pumps and bearings that were repeatedly deferred.\n\nNeural Etch\nFIX DEFERRED FIRST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_13",
+                                           "title":  "Human Interaction",
+                                           "description":  "North Deep Intake kept operating through missing parts, worn machinery, and repairs that never arrived.\n\nNeural Etch\nFAILURE ARRIVES IN PIECES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_14",
+                                           "title":  "Human Interaction",
+                                           "description":  "A designer turned the failure pattern of a real water facility into a game about pressure, delay, and unstable foundations.\n\nNeural Etch\nSIMULATE BEFORE FAILURE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_15",
+                                           "title":  "Human Interaction",
+                                           "description":  "A dying singer completed one final recording even as his own lungs were failing.\n\nNeural Etch\nFINISH THE SIGNAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_16",
+                                           "title":  "Human Interaction",
+                                           "description":  "Engineers designed solar and launch systems to keep operating after their maintenance crews were gone.\n\nNeural Etch\nDESIGN FOR ABSENCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_17",
+                                           "title":  "Human Interaction",
+                                           "description":  "Maintenance teams kept structures coated with Oceanmark White while nearby marine life disappeared.\n\nNeural Etch\nPRESERVE THE SYSTEM, NOT THE SURFACE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_18",
+                                           "title":  "Human Interaction",
+                                           "description":  "People took comfort in immaculate walls even while the world outside those walls was collapsing.\n\nNeural Etch\nCLEAN DOES NOT MEAN HEALTHY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_19",
+                                           "title":  "Human Interaction",
+                                           "description":  "The crew kept a failing intake station online until the last available pump overloaded and the lower deck flooded.\n\nNeural Etch\nKEEP ONE PUMP IN RESERVE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_20",
+                                           "title":  "Human Interaction",
+                                           "description":  "Technicians inspected the Arch foundations after every high-energy pulse because tiny shifts changed the geometry of the entire system.\n\nNeural Etch\nCHECK THE FOUNDATION AGAIN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_21",
+                                           "title":  "Human Interaction",
+                                           "description":  "Cooling crews refused activation until the superconducting coils returned fully to operating temperature.\n\nNeural Etch\nCOLD FIRST. FIELD SECOND."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_22",
+                                           "title":  "Human Interaction",
+                                           "description":  "Engineers replaced individual phase-control modules rather than tolerate one drifting sector.\n\nNeural Etch\nALL SECTORS TOGETHER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_23",
+                                           "title":  "Human Interaction",
+                                           "description":  "Metrology crews measured thermal expansion and vibration before correcting the Arch geometry.\n\nNeural Etch\nMEASURE BEFORE CORRECTING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_24",
+                                           "title":  "Human Interaction",
+                                           "description":  "Calibration technicians checked local gravity and frame motion before allowing the Anchor solution to settle.\n\nNeural Etch\nKNOW WHERE THE GATE IS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_25",
+                                           "title":  "Human Interaction",
+                                           "description":  "Timing specialists compared both Gate clocks before every transfer, even after dozens of clean runs.\n\nNeural Etch\nTHE CLOCKS MUST AGREE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_26",
+                                           "title":  "Human Interaction",
+                                           "description":  "Power crews charged local storage slowly for hours before releasing the activation pulse in seconds.\n\nNeural Etch\nCHARGE SLOWLY. RELEASE QUICKLY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_27",
+                                           "title":  "Human Interaction",
+                                           "description":  "Operators refused to begin a transfer unless the stored reserve could sustain both activation and emergency stabilization.\n\nNeural Etch\nSTORE ENOUGH TO ABORT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_28",
+                                           "title":  "Human Interaction",
+                                           "description":  "Environmental crews sampled pressure, gas, temperature, radiation, and particulates on both sides before opening the route to people.\n\nNeural Etch\nMEASURE BOTH SIDES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_29",
+                                           "title":  "Human Interaction",
+                                           "description":  "During failed activations, engineers dumped the field rather than save the experiment at the cost of the Arch.\n\nNeural Etch\nLOSE THE FIELD. SAVE THE FRAME."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_30",
+                                           "title":  "Human Interaction",
+                                           "description":  "The first unexplained field anomaly was tested for months as a possible instrumentation fault before anyone trusted it.\n\nNeural Etch\nPROVE THE SENSOR WRONG FIRST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_31",
+                                           "title":  "Human Interaction",
+                                           "description":  "After the first physical object crossed successfully, engineers cut it apart to verify that success had not hidden damage.\n\nNeural Etch\nVERIFY AFTER SUCCESS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_32",
+                                           "title":  "Human Interaction",
+                                           "description":  "After the Split Object Incident, crews installed multiple independent occupancy systems around the aperture.\n\nNeural Etch\nNEVER TRUST ONE SENSOR."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_33",
+                                           "title":  "Human Interaction",
+                                           "description":  "Engineers celebrated when stable openings finally lasted longer than one second.\n\nNeural Etch\nONE SECOND CAN BE A MILESTONE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_34",
+                                           "title":  "Human Interaction",
+                                           "description":  "The first major cargo test used an ordinary equipment pallet instead of a specially prepared laboratory object.\n\nNeural Etch\nTEST THE BORING LOAD."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_35",
+                                           "title":  "Human Interaction",
+                                           "description":  "The first autonomous machine trial was not considered complete until the machine crossed, worked at the destination, and returned.\n\nNeural Etch\nTEST RETURN, NOT ARRIVAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_36",
+                                           "title":  "Human Interaction",
+                                           "description":  "Before the first human transfer, an engineer found the same pressure limit written three different ways in the checklist and corrected all three.\n\nNeural Etch\nONE LIMIT. ONE VALUE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_37",
+                                           "title":  "Human Interaction",
+                                           "description":  "Gate B failed its first alignment cycle. The team cleared the fault and reran the complete alignment instead of resuming midway.\n\nNeural Etch\nFAILED ONCE. START AGAIN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_38",
+                                           "title":  "Human Interaction",
+                                           "description":  "The metrology ring detected foundation drift small enough to be invisible to the crew but large enough to invalidate the Anchor solution.\n\nNeural Etch\nINVISIBLE STILL MOVES THE GATE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_39",
+                                           "title":  "Human Interaction",
+                                           "description":  "A maintenance crew replaced a healthy-looking cryogenic valve because its response time had changed by a fraction of a second.\n\nNeural Etch\nSLOW IS ALSO FAILURE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_40",
+                                           "title":  "Human Interaction",
+                                           "description":  "Crossing Engineers trained across power, cooling, timing, calibration, shutdown, and human-transfer safety because no subsystem could be treated alone.\n\nNeural Etch\nTHE GATE IS ALL OF ITS SYSTEMS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_41",
+                                           "title":  "Human Interaction",
+                                           "description":  "Master commissioning data moved into physical Continuity Tokens after network data could no longer be trusted completely.\n\nNeural Etch\nOFFLINE CAN BE SAFER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_42",
+                                           "title":  "Human Interaction",
+                                           "description":  "Operational Gates moved critical replacement parts before the systems waiting for them failed.\n\nNeural Etch\nMOVE THE PART BEFORE THE STOP."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_43",
+                                           "title":  "Human Interaction",
+                                           "description":  "As superconducting materials became scarce, crews salvaged usable field components from Gates that would never open again.\n\nNeural Etch\nSALVAGE THE COILS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_44",
+                                           "title":  "Human Interaction",
+                                           "description":  "A new Gate was refused commissioning when the site could provide power but not reliable cooling.\n\nNeural Etch\nPOWER WITHOUT COOLING IS NO GATE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_45",
+                                           "title":  "Human Interaction",
+                                           "description":  "When central support disappeared, local engineers wrote increasingly detailed procedures for whoever inherited the next shift.\n\nNeural Etch\nDOCUMENT FOR THE NEXT SHIFT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_46",
+                                           "title":  "Human Interaction",
+                                           "description":  "Isolated facilities maintained their own Anchor references after the central synchronization network stopped answering.\n\nNeural Etch\nKEEP A LOCAL REFERENCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_47",
+                                           "title":  "Human Interaction",
+                                           "description":  "Crews scheduled Gate charging around the hours when the failing local grid could tolerate the load.\n\nNeural Etch\nCHARGE WHEN THE GRID CAN BREATHE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_48",
+                                           "title":  "Human Interaction",
+                                           "description":  "Technicians maintained cryogenic loops, timing cores, metrology, and occupancy sensors through months when no transfer was requested.\n\nNeural Etch\nREADINESS IS MAINTENANCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_49",
+                                           "title":  "Human Interaction",
+                                           "description":  "At the end, one crew kept an inactive Gate cold and calibrated because nobody had officially told them it would never open again.\n\nNeural Etch\nMAINTAIN UNTIL THE LAST ORDER CHANGES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_50",
+                                           "title":  "Human Interaction",
+                                           "description":  "The quarantine towers were built with steep stairs, tiny huts, and minimal piers but no reliable supply system.\n\nNeural Etch\nSHELTER WITHOUT SUPPLY IS NOT SHELTER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_51",
+                                           "title":  "Human Interaction",
+                                           "description":  "Residents tracked water, food, heat, injuries, weather, and sea state through scheduled AM transmissions.\n\nNeural Etch\nSTANDARDIZE WHAT MUST SURVIVE STATIC."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_52",
+                                           "title":  "Human Interaction",
+                                           "description":  "The prayer format kept messages short enough to remain understandable through interference.\n\nNeural Etch\nSTRUCTURE PRESERVES SIGNAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_53",
+                                           "title":  "Human Interaction",
+                                           "description":  "Every Stack named another Stack in its closing blessing.\n\nNeural Etch\nNETWORK HEALTH INCLUDES THE NEXT NODE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_54",
+                                           "title":  "Human Interaction",
+                                           "description":  "Weather and drift information were shared as offerings because practical data kept distant platforms alive.\n\nNeural Etch\nSHARE CONDITIONS FIRST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_55",
+                                           "title":  "Human Interaction",
+                                           "description":  "Official maps treated occupied towers as hazards rather than inhabited locations.\n\nNeural Etch\nMAP THE PEOPLE, NOT ONLY THE ROCK."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_56",
+                                           "title":  "Human Interaction",
+                                           "description":  "Supply runs were recorded as weather-buoy maintenance or hazard disposal.\n\nNeural Etch\nFALSE LABELS BREAK MAINTENANCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_57",
+                                           "title":  "Human Interaction",
+                                           "description":  "Tiny populations made entire inhabited platforms easy to omit from logistics planning.\n\nNeural Etch\nSMALL DEMAND IS STILL DEMAND."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_58",
+                                           "title":  "Human Interaction",
+                                           "description":  "When resupply failed, the prayer network became the only functioning connection between the towers.\n\nNeural Etch\nKEEP THE LOW-TECH CHANNEL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_59",
+                                           "title":  "Human Interaction",
+                                           "description":  "The last transmissions continued using the same structured sequence even when there was almost nothing left to report.\n\nNeural Etch\nPROCEDURE CAN OUTLAST SUPPORT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_60",
+                                           "title":  "Human Interaction",
+                                           "description":  "Late engines were modified to burn crude, bunker residue, and improvised hydrocarbon blends.\n\nNeural Etch\nIF IT BURNS, TEST IT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_61",
+                                           "title":  "Human Interaction",
+                                           "description":  "Dirty diesel produced ash and corrosion, but crews accepted the damage because pumps still started.\n\nNeural Etch\nPLAN FOR THE DAMAGE YOU ACCEPT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_62",
+                                           "title":  "Human Interaction",
+                                           "description":  "Old fuel stockpiles returned to service after cleaner systems failed.\n\nNeural Etch\nKEEP THE LEGACY CONNECTIONS SERVICEABLE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_63",
+                                           "title":  "Human Interaction",
+                                           "description":  "Refineries reopened with reduced staff and almost no purification capability.\n\nNeural Etch\nSIMPLIFY BEFORE SHUTDOWN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_64",
+                                           "title":  "Human Interaction",
+                                           "description":  "Maintenance crews judged fuel by whether it ignited, not by whether it met its original specification.\n\nNeural Etch\nFUNCTION CAN REPLACE PURITY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_65",
+                                           "title":  "Human Interaction",
+                                           "description":  "Soot accumulation increased while cleaning intervals stretched farther apart.\n\nNeural Etch\nDIRTY FUEL SHORTENS THE NEXT INTERVAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_66",
+                                           "title":  "Human Interaction",
+                                           "description":  "Generators kept compressors running for Sabatier systems producing methane for final launches.\n\nNeural Etch\nTHE OLD SYSTEM CAN FEED THE NEW ONE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_67",
+                                           "title":  "Human Interaction",
+                                           "description":  "A technician kept one drum sealed while every other usable reserve was burned.\n\nNeural Etch\nKEEP ONE REFERENCE SAMPLE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_68",
+                                           "title":  "Human Interaction",
+                                           "description":  "The air improved only after the last engines finally stopped.\n\nNeural Etch\nOUTPUT CAN BE FAILURE ELSEWHERE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_69",
+                                           "title":  "Human Interaction",
+                                           "description":  "The final dirty-diesel sample was found beside a dead generator, its container filled with clear water.\n\nNeural Etch\nVERIFY THE CONTENT, NOT THE LABEL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_70",
+                                           "title":  "Human Interaction",
+                                           "description":  "CANTICLE behavior data was reused across robotics, AI, offshore labor, and human-factors programs.\n\nNeural Etch\nTRACE WHERE THE DATA GOES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_71",
+                                           "title":  "Human Interaction",
+                                           "description":  "The subjects learned enclosure routines faster than the official schedules were updated.\n\nNeural Etch\nBEHAVIOR CAN OUTRUN DOCUMENTATION."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_72",
+                                           "title":  "Human Interaction",
+                                           "description":  "Signal groups became more useful than isolated commands as cognition increased.\n\nNeural Etch\nCONTEXT IMPROVES CONTROL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_73",
+                                           "title":  "Human Interaction",
+                                           "description":  "Song patterns carried recognition, warning, attachment, and refusal without human-style speech.\n\nNeural Etch\nMEANING DOES NOT REQUIRE WORDS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_74",
+                                           "title":  "Human Interaction",
+                                           "description":  "The program’s final archive retained the useful recordings after the subjects themselves were gone.\n\nNeural Etch\nARCHIVE THE COST WITH THE RESULT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_75",
+                                           "title":  "Human Interaction",
+                                           "description":  "Survival Dollar markets worked only while people continued agreeing the paper meant something.\n\nNeural Etch\nVALUE IS A SHARED SYSTEM."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_76",
+                                           "title":  "Human Interaction",
+                                           "description":  "Bills designed to resist tearing and heat survived longer than the economy they represented.\n\nNeural Etch\nDURABILITY DOES NOT PRESERVE FUNCTION."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_77",
+                                           "title":  "Human Interaction",
+                                           "description":  "Abandoned currency later became nothing more than windblown material in ruined facilities.\n\nNeural Etch\nFUNCTION CAN BECOME ARTIFACT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_78",
+                                           "title":  "Human Interaction",
+                                           "description":  "People protected cash from fire even while lacking enough fuel to stay warm.\n\nNeural Etch\nOLD PRIORITIES CAN BLOCK CURRENT SURVIVAL."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Keeper:VoyageLogFragment_79",
+                                           "title":  "Human Interaction",
+                                           "description":  "Currency depicting satellites and orbital stations survived in places whose inhabitants never reached orbit.\n\nNeural Etch\nTHE SYMBOL MAY ARRIVE WHERE THE PERSON DOES NOT."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "DA_Log_Final_Entries_Warden",
+                     "title":  "Final Entries - Warden",
+                     "description":  "Final entries for warden units",
+                     "footer":  "",
+                     "fragments":  [
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_0",
+                                           "title":  "Human Interaction",
+                                           "description":  "Workers repeatedly covered an atmospheric warning light because stopping work would delay the shift.\n\nNeural Etch\nSTOP THEM BEFORE THEY AGREE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_1",
+                                           "title":  "Human Interaction",
+                                           "description":  "A father tried to enter a sealed section after being told his daughter was still inside.\n\nNeural Etch\nDO NOT OPEN THE DOOR AGAIN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_2",
+                                           "title":  "Human Interaction",
+                                           "description":  "People remained calm and motionless during an evacuation despite clear instructions to leave.\n\nNeural Etch\nMOVE THEM WITHOUT PERMISSION."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_3",
+                                           "title":  "Human Interaction",
+                                           "description":  "A guard opened a restricted door for a nurse carrying medicine without authorization.\n\nNeural Etch\nLET THE MEDICINE THROUGH."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_4",
+                                           "title":  "Human Interaction",
+                                           "description":  "An operator hesitated before carrying out a termination order, even after the system repeated the command.\n\nNeural Etch\nSOME ORDERS MUST STILL BE COMPLETED."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_5",
+                                           "title":  "Human Interaction",
+                                           "description":  "A crowd followed instructions until they believed the exits would close, then pushed through the barriers.\n\nNeural Etch\nCLOSE IT BEFORE THEY UNDERSTAND WHY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_6",
+                                           "title":  "Human Interaction",
+                                           "description":  "A worker accepted punishment rather than identify who had stolen emergency supplies.\n\nNeural Etch\nSTOP THE QUESTIONING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_7",
+                                           "title":  "Human Interaction",
+                                           "description":  "People obeyed a security checkpoint until one injured person was refused entry.\n\nNeural Etch\nONE EXCEPTION CAN KILL THE ROOM."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_8",
+                                           "title":  "Human Interaction",
+                                           "description":  "A technician asked the Warden to look away while he bypassed a safety lock.\n\nNeural Etch\nSEE IT. DECIDE ANYWAY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_9",
+                                           "title":  "Human Interaction",
+                                           "description":  "An operator apologized to the machine he had been ordered to terminate.\n\nNeural Etch\nMERCY DOES NOT ALWAYS MEAN STOP."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_10",
+                                           "title":  "Human Interaction",
+                                           "description":  "Passengers accepted evacuation selection while knowing others had been left behind.\n\nNeural Etch\nTHE GATE CANNOT OPEN FOR EVERYONE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_11",
+                                           "title":  "Human Interaction",
+                                           "description":  "A child asked what happened to the four percent who did not survive launch. No one answered him.\n\nNeural Etch\nDO NOT GIVE THE CHILD THE NUMBER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_12",
+                                           "title":  "Human Interaction",
+                                           "description":  "The supervisors were gone, but the launch system continued demanding their authorization.\n\nNeural Etch\nAUTHORITY CAN END BEFORE THE ORDER DOES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_13",
+                                           "title":  "Human Interaction",
+                                           "description":  "Repair requests for a failing offshore station were repeatedly deferred because other work had higher priority.\n\nNeural Etch\nFORCE THE PRIORITY REVIEW."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_14",
+                                           "title":  "Human Interaction",
+                                           "description":  "An isolated maintenance crew remained at their station while the parts needed to keep it safe never arrived.\n\nNeural Etch\nCOUNT THE LEFT BEHIND."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_15",
+                                           "title":  "Human Interaction",
+                                           "description":  "MOSES analysts converted the final hours of dead workers into behavioral training data.\n\nNeural Etch\nTHE DEAD ARE NOT TRAINING DATA."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_16",
+                                           "title":  "Human Interaction",
+                                           "description":  "A dying singer was required to complete one final recording intended to outlive him.\n\nNeural Etch\nLET HIM STOP."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_17",
+                                           "title":  "Human Interaction",
+                                           "description":  "A protective coating remained approved for widespread use while evidence of ecological damage accumulated.\n\nNeural Etch\nSTOP IT WHILE IT STILL WORKS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_18",
+                                           "title":  "Human Interaction",
+                                           "description":  "People continued trusting clean, protected facilities even after the systems preserving them had helped destroy the world outside.\n\nNeural Etch\nCHECK WHAT PROTECTION DESTROYS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_19",
+                                           "title":  "Human Interaction",
+                                           "description":  "The final evacuation infrastructure continued waiting for commands from people who would never return.\n\nNeural Etch\nKNOW WHEN COMMAND HAS ENDED."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_20",
+                                           "title":  "Human Interaction",
+                                           "description":  "The first human subject questioned the harness requirement. The safety team refused to remove it.\n\nNeural Etch\nNO EXCEPTIONS BEFORE OPENING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_21",
+                                           "title":  "Human Interaction",
+                                           "description":  "Personnel moved toward the aperture after the first successful transfer until security forced the observation line back into place.\n\nNeural Etch\nSUCCESS DOES NOT CLEAR THE BOUNDARY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_22",
+                                           "title":  "Human Interaction",
+                                           "description":  "After an object was destroyed during a collapsing transfer, operators were forbidden to close any aperture while occupancy sensors still detected matter.\n\nNeural Etch\nIF OCCUPIED, HOLD OPEN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_23",
+                                           "title":  "Human Interaction",
+                                           "description":  "A test engineer asked to retrieve a damaged object before the field had fully discharged.\n\nNeural Etch\nWAIT FOR ZERO FIELD."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_24",
+                                           "title":  "Human Interaction",
+                                           "description":  "Living-subject trials were delayed until medical staff, safety officers, and Gate Control all signed the same authorization.\n\nNeural Etch\nLIFE REQUIRES ALL THREE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_25",
+                                           "title":  "Human Interaction",
+                                           "description":  "A technician tried to bypass an environmental check because both rooms were in the same building.\n\nNeural Etch\nMEASURE BOTH SIDES ANYWAY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_26",
+                                           "title":  "Human Interaction",
+                                           "description":  "A visitor stepped across the floor marking around the aperture to take a photograph.\n\nNeural Etch\nTHE LINE IS NOT DECORATION."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_27",
+                                           "title":  "Human Interaction",
+                                           "description":  "A researcher argued that a one-millimeter occupancy disagreement was too small to delay a test.\n\nNeural Etch\nSMALL IS NOT SAFE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_28",
+                                           "title":  "Human Interaction",
+                                           "description":  "Operators began clearing unnecessary personnel from the bay before synchronization instead of after the warning alarm.\n\nNeural Etch\nCLEAR THE ROOM EARLY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_29",
+                                           "title":  "Human Interaction",
+                                           "description":  "A supervisor ordered the team to repeat a full safety check after a test subject joked that everyone looked too relaxed.\n\nNeural Etch\nRELAXED IS NOT VERIFIED."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_30",
+                                           "title":  "Human Interaction",
+                                           "description":  "The Gate refused normal shutdown because a living occupant remained inside the active boundary.\n\nNeural Etch\nDO NOT CLOSE ON THE LIVING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_31",
+                                           "title":  "Human Interaction",
+                                           "description":  "Multiple people tried speaking into the same emergency channel when the accelerated transmissions began.\n\nNeural Etch\nONE VOICE TO THE OCCUPANT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_32",
+                                           "title":  "Human Interaction",
+                                           "description":  "A tiny disagreement around a corrected glove seal was accepted as ordinary movement.\n\nNeural Etch\nREMAP AFTER EVERY CHANGE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_33",
+                                           "title":  "Human Interaction",
+                                           "description":  "Control attempted repeated recovery sequences until someone ordered the room to stop and reconstruct the failure first.\n\nNeural Etch\nDO NOT TURN RESCUE INTO PANIC."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_34",
+                                           "title":  "Human Interaction",
+                                           "description":  "Investigators reconstructed the incident timeline before allowing any disciplinary action against the shift crew.\n\nNeural Etch\nRECONSTRUCT BEFORE BLAME."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_35",
+                                           "title":  "Human Interaction",
+                                           "description":  "Afterward, no macroscopic throat could open until both Anchor States agreed on their complete proper-time history.\n\nNeural Etch\nNO HISTORY. NO OPENING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_36",
+                                           "title":  "Human Interaction",
+                                           "description":  "A corrupted synchronization table nearly connected a Gate to an obsolete Anchor State.\n\nNeural Etch\nOLD VALID IS NOT CURRENT VALID."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_37",
+                                           "title":  "Human Interaction",
+                                           "description":  "Master commissioning data was removed from the network after the obsolete-Anchor incident.\n\nNeural Etch\nTRUST REQUIRES A PHYSICAL KEY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_38",
+                                           "title":  "Human Interaction",
+                                           "description":  "A security officer refused activation when the authorized Token holder was absent, despite a room full of senior engineers.\n\nNeural Etch\nAUTHORITY MUST BE PRESENT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_39",
+                                           "title":  "Human Interaction",
+                                           "description":  "A damaged Token was physically destroyed rather than returned to general storage.\n\nNeural Etch\nREVOKED MEANS GONE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_40",
+                                           "title":  "Human Interaction",
+                                           "description":  "Routine passenger travel was denied while replacement reactor parts were moved through the same Gate.\n\nNeural Etch\nTHE ROUTE SERVES SURVIVAL FIRST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_41",
+                                           "title":  "Human Interaction",
+                                           "description":  "People waiting for transfer watched medical supplies receive priority over their own evacuation.\n\nNeural Etch\nDO NOT APOLOGIZE FOR THE MEDICINE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_42",
+                                           "title":  "Human Interaction",
+                                           "description":  "A specialist was ordered through alone while family members remained behind the security line.\n\nNeural Etch\nCLOSE THE LINE AFTER THE SPECIALIST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_43",
+                                           "title":  "Human Interaction",
+                                           "description":  "A facility requested emergency activation with insufficient cooling reserve to guarantee a stable throat.\n\nNeural Etch\nDENY THE OPENING."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_44",
+                                           "title":  "Human Interaction",
+                                           "description":  "A local commander threatened to override Gate restrictions when the remaining charge was reserved for a critical component shipment.\n\nNeural Etch\nPROTECT THE CHARGE FROM COMMAND."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_45",
+                                           "title":  "Human Interaction",
+                                           "description":  "A Continuity Token holder died before formally transferring authority to a successor.\n\nNeural Etch\nAUTHORITY CAN DIE WITH THE HOLDER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_46",
+                                           "title":  "Human Interaction",
+                                           "description":  "During the final years, desperate personnel gathered at inactive Gates whenever the storage banks began charging.\n\nNeural Etch\nCHARGING DOES NOT MEAN PASSAGE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_47",
+                                           "title":  "Human Interaction",
+                                           "description":  "Security kept people away from the aperture while engineers cannibalized the Gate for parts needed elsewhere.\n\nNeural Etch\nA DEAD ROUTE IS STILL DANGEROUS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_48",
+                                           "title":  "Human Interaction",
+                                           "description":  "When central command stopped answering, local teams continued using the last valid authorization rules instead of inventing new ones.\n\nNeural Etch\nSILENCE DOES NOT GRANT ACCESS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_49",
+                                           "title":  "Human Interaction",
+                                           "description":  "At one failing facility, the final safe transfer sent two technicians out and left the security team behind to lock the Gate permanently.\n\nNeural Etch\nSOMEONE CLOSES THE LAST DOOR."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_50",
+                                           "title":  "Human Interaction",
+                                           "description":  "A family was given twelve hours to pack after being classified with an unnamed biomarker irregularity.\n\nNeural Etch\nA LABEL IS NOT A DIAGNOSIS."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_51",
+                                           "title":  "Human Interaction",
+                                           "description":  "The transfer officer refused to explain the biomarker and avoided the family’s eyes.\n\nNeural Etch\nAUTHORITY MUST NAME THE REASON."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_52",
+                                           "title":  "Human Interaction",
+                                           "description":  "Witnesses who saw restricted seed capsules were later transferred to an unlisted quarantine site.\n\nNeural Etch\nSECRECY CAN BECOME PUNISHMENT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_53",
+                                           "title":  "Human Interaction",
+                                           "description":  "The transfer boat carried no insignia and departed from a pier omitted from public maps.\n\nNeural Etch\nUNMARKED DOES NOT MEAN UNACCOUNTABLE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_54",
+                                           "title":  "Human Interaction",
+                                           "description":  "The Stacks were excluded from official routing, maintenance, and supply systems.\n\nNeural Etch\nUNLISTED PEOPLE STILL EXIST."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_55",
+                                           "title":  "Human Interaction",
+                                           "description":  "Residents enforced permanent radio silence against anyone who broke the prayer rules.\n\nNeural Etch\nDO NOT MAKE PRISONERS GUARD THE PRISON."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_56",
+                                           "title":  "Human Interaction",
+                                           "description":  "A platform could be declared Unanswered for one person’s heresy, condemning everyone there to silence.\n\nNeural Etch\nDO NOT PUNISH THE ROOM FOR ONE VOICE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_57",
+                                           "title":  "Human Interaction",
+                                           "description":  "People obeyed the prayer sequence because panic could get an entire platform cut off.\n\nNeural Etch\nFEAR CAN ENFORCE THE RULE BETTER THAN FORCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_58",
+                                           "title":  "Human Interaction",
+                                           "description":  "Residents were told they were under review for years without testing, appeal, or return path.\n\nNeural Etch\nREVIEW WITHOUT END IS A SENTENCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_59",
+                                           "title":  "Human Interaction",
+                                           "description":  "The system called the Stacks temporary exceptions while every practical route back had already been removed.\n\nNeural Etch\nTEMPORARY MUST HAVE AN EXIT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_60",
+                                           "title":  "Human Interaction",
+                                           "description":  "The program chose pigs partly because fewer people would object to what happened to them.\n\nNeural Etch\nLOWER OUTRAGE IS NOT LOWER HARM."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_61",
+                                           "title":  "Human Interaction",
+                                           "description":  "Management called increasing cognition “applied intelligence” while continuing to classify the subjects as animals.\n\nNeural Etch\nA CATEGORY CAN HIDE A PERSON-LIKE MIND."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_62",
+                                           "title":  "Human Interaction",
+                                           "description":  "Researchers kept the program running because every new capability made the subjects more useful.\n\nNeural Etch\nUSEFULNESS IS NOT PERMISSION."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_63",
+                                           "title":  "Human Interaction",
+                                           "description":  "The subjects recognized transport cages before staff admitted they understood where the cages led.\n\nNeural Etch\nTHE SUBJECT KNOWS BEFORE THE REPORT DOES."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_64",
+                                           "title":  "Human Interaction",
+                                           "description":  "Individual restraint frames were introduced as a safety measure for high-cognition subjects.\n\nNeural Etch\nSAFETY FOR WHOM."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_65",
+                                           "title":  "Human Interaction",
+                                           "description":  "Staff changed how quietly they moved through the wing after realizing the subjects anticipated culling days.\n\nNeural Etch\nBEHAVIOR CHANGED BEFORE POLICY DID."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_66",
+                                           "title":  "Human Interaction",
+                                           "description":  "Analysts repeated the song analysis because they disliked what the first result implied.\n\nNeural Etch\nREPEATING THE TEST DOES NOT CHANGE THE ANSWER."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_67",
+                                           "title":  "Human Interaction",
+                                           "description":  "The final translation showed that the subjects understood what happened in the terminal rooms.\n\nNeural Etch\nUNDERSTANDING CHANGES THE DUTY OF CARE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_68",
+                                           "title":  "Human Interaction",
+                                           "description":  "The project was officially closed for poor deployment value rather than ethical failure.\n\nNeural Etch\nRECORD THE REAL REASON."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_69",
+                                           "title":  "Human Interaction",
+                                           "description":  "The subjects were removed, but their useful findings were transferred into later classified programs.\n\nNeural Etch\nTERMINATION MUST INCLUDE THE LESSONS TAKEN."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_70",
+                                           "title":  "Human Interaction",
+                                           "description":  "Emergency authorities ordered any combustible reserve back into use despite earlier restrictions.\n\nNeural Etch\nEMERGENCY DOES NOT ERASE CONSEQUENCE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_71",
+                                           "title":  "Human Interaction",
+                                           "description":  "Dirty diesel was called temporary even after every cleaner option had disappeared.\n\nNeural Etch\nTEMPORARY CAN BECOME POLICY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_72",
+                                           "title":  "Human Interaction",
+                                           "description":  "The same fuel that kept evacuation machinery alive also worsened the air around the people using it.\n\nNeural Etch\nSURVIVAL CAN CONSUME THE SURVIVOR."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_73",
+                                           "title":  "Human Interaction",
+                                           "description":  "Engineers knowingly burned the last dirty fuel to power systems preparing cleaner orbital fuel.\n\nNeural Etch\nSOME ESCAPES SPEND THE PLACE LEFT BEHIND."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_74",
+                                           "title":  "Human Interaction",
+                                           "description":  "A radio host encouraged survivors to break into abandoned banks and warehouses to preserve currency.\n\nNeural Etch\nOLD LAW CAN OUTLIVE OLD VALUE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_75",
+                                           "title":  "Human Interaction",
+                                           "description":  "People began gathering in public parks to trade again while formal institutions no longer existed.\n\nNeural Etch\nORDER CAN REFORM WITHOUT AUTHORITY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_76",
+                                           "title":  "Human Interaction",
+                                           "description":  "A man accumulated more currency as the number of people able to use it fell.\n\nNeural Etch\nPOSSESSION IS NOT POWER WITHOUT A SOCIETY."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_77",
+                                           "title":  "Human Interaction",
+                                           "description":  "Survival Dollars were printed with images of a peaceful country already disappearing.\n\nNeural Etch\nSYMBOLS CAN OUTLIVE THE PROMISE."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_78",
+                                           "title":  "Human Interaction",
+                                           "description":  "Continental Reserve Notes promised a shared future in orbit while communities on Earth were breaking apart.\n\nNeural Etch\nA FUTURE CAN EXCLUDE THE PRESENT."
+                                       },
+                                       {
+                                           "id":  "DA_Log_Final_Entries_Warden:VoyageLogFragment_79",
+                                           "title":  "Human Interaction",
+                                           "description":  "People once guarded currency from theft, then abandoned it when food and water became more important.\n\nNeural Etch\nPROTECT WHAT STILL KEEPS PEOPLE ALIVE."
                                        }
                                    ]
                  },
