@@ -965,6 +965,806 @@
         "Subtitle":  "We can use this methane to keep the heating systems running."
     },
     {
+        "Name":  "CU6-HOLO-ADD_C_001",
+        "Duration":  6.441315,
+        "Subtitle":  "This room looked different before you started bringing things in."
+    },
+    {
+        "Name":  "CU6-HOLO-ADD_C_002",
+        "Duration":  2.895737,
+        "Subtitle":  "I think I like it better now."
+    },
+    {
+        "Name":  "CU6-HOLO-ADD_C_003",
+        "Duration":  3.4333787,
+        "Subtitle":  "Could we put something on that wall?"
+    },
+    {
+        "Name":  "CU6-HOLO-ADD_C_004",
+        "Duration":  5.270204,
+        "Subtitle":  "If you find a plant, could we have one here?"
+    },
+    {
+        "Name":  "CU6-HOLO-ADD_C_005",
+        "Duration":  2.0997279,
+        "Subtitle":  "What is that?"
+    },
+    {
+        "Name":  "CU6-HOLO-ADD_C_006",
+        "Duration":  3.8938775,
+        "Subtitle":  "Do plants care if nobody talks to them?"
+    },
+    {
+        "Name":  "CU6-HOLO-ADD_C_007",
+        "Duration":  3.1540816,
+        "Subtitle":  "You always carry so much."
+    },
+    {
+        "Name":  "CU6-HOLO-ADD_C_008",
+        "Duration":  2.6013606,
+        "Subtitle":  "What is all that stuff for?"
+    },
+    {
+        "Name":  "CU6-HOLO-ADD_C_009",
+        "Duration":  3.4960544,
+        "Subtitle":  "Do you ever forget where you put things?"
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_001",
+        "Duration":  2.695873,
+        "Subtitle":  "You came back"
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_002",
+        "Duration":  2.197279,
+        "Subtitle":  "What did you find?"
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_003",
+        "Duration":  2.7556462,
+        "Subtitle":  "You have snow on you."
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_004",
+        "Duration":  2.7007937,
+        "Subtitle":  "You were gone a long time."
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_005",
+        "Duration":  1.9993651,
+        "Subtitle":  "That was quick."
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_006",
+        "Duration":  2.751746,
+        "Subtitle":  "Was it dangerous out there?"
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_007",
+        "Duration":  3.1675284,
+        "Subtitle":  "Did anything surprise you?"
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_008",
+        "Duration":  2.8505216,
+        "Subtitle":  "Did you find somewhere new?"
+    },
+    {
+        "Name":  "CU6-HOLO-BACK_C_009",
+        "Duration":  2.6970522,
+        "Subtitle":  "Was the sea moving?"
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_01",
+        "Duration":  2.4700227,
+        "Subtitle":  "I don't want to be alone."
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_02",
+        "Duration":  2.4490702,
+        "Subtitle":  "You're going again?"
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_03",
+        "Duration":  2.4808164,
+        "Subtitle":  "Where are you going?"
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_04",
+        "Duration":  3.1963718,
+        "Subtitle":  "How long do you think you'll be?"
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_05",
+        "Duration":  4.397279,
+        "Subtitle":  "Please, don't leave me alone."
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_06",
+        "Duration":  3.102449,
+        "Subtitle":  "Do you have to go now?"
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_07",
+        "Duration":  7.4440136,
+        "Subtitle":  "I know I'm safe here."
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_07",
+        "Duration":  7.4440136,
+        "Subtitle":  "That isn't the same as not being lonely."
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_08",
+        "Duration":  2.898322,
+        "Subtitle":  "Please don't be gone too long."
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_09",
+        "Duration":  3.2722223,
+        "Subtitle":  "I wish I could take one more step."
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_10",
+        "Duration":  8.39746,
+        "Subtitle":  "I didn't know real things could be... trapped."
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_10",
+        "Duration":  8.39746,
+        "Subtitle":  "All this time, I wanted to be real."
+    },
+    {
+        "Name":  "CU6-HOLO-EXIT_C_11",
+        "Duration":  5.4433784,
+        "Subtitle":  "Please, don't make this room my whole world again."
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_01",
+        "Duration":  3.197279,
+        "Subtitle":  "Do you have a favorite place?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_02",
+        "Duration":  3.8063493,
+        "Subtitle":  "Do you ever get tired of repairing things?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_03",
+        "Duration":  4.6198187,
+        "Subtitle":  "If you didn't have a mission, what would you do?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_04",
+        "Duration":  4.3926983,
+        "Subtitle":  "Have you ever done something just because you wanted to?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_05",
+        "Duration":  5.7475057,
+        "Subtitle":  "If you could bring one thing back from outside, what would you choose?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_06",
+        "Duration":  4.7415648,
+        "Subtitle":  "Do you think the people we send to orbit are scared?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_07",
+        "Duration":  3.4863946,
+        "Subtitle":  "Do you miss people you never met?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_08",
+        "Duration":  3.1621315,
+        "Subtitle":  "What does the sky look like today?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_09",
+        "Duration":  2.9822223,
+        "Subtitle":  "Do you understand jokes?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_10",
+        "Duration":  3.3959184,
+        "Subtitle":  "Do you know when you're happy?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_11",
+        "Duration":  2.8390703,
+        "Subtitle":  "Do you have favorite sounds?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_12",
+        "Duration":  2.535737,
+        "Subtitle":  "Do you ever want to stop?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_13",
+        "Duration":  4.693333,
+        "Subtitle":  "What do you think about when nobody is talking to you?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_14",
+        "Duration":  4.3675284,
+        "Subtitle":  "Do you remember the first thing you ever saw?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_15",
+        "Duration":  7.4961905,
+        "Subtitle":  "Do you think machines can be lonely?"
+    },
+    {
+        "Name":  "CU6-HOLO-QUESTION_C_15",
+        "Duration":  7.4961905,
+        "Subtitle":  "That was probably too obvious."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_01",
+        "Duration":  7.0533333,
+        "Subtitle":  "I'm still trying to understand that."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_01",
+        "Duration":  7.0533333,
+        "Subtitle":  "The bed says I'm dead."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_02",
+        "Duration":  3.972789,
+        "Subtitle":  "I wish I knew which memories were really mine."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_03",
+        "Duration":  3.4928799,
+        "Subtitle":  "I wonder if she was scared."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_04",
+        "Duration":  7.1460543,
+        "Subtitle":  "I also know she isn't."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_04",
+        "Duration":  7.1460543,
+        "Subtitle":  "I know she's me."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_05",
+        "Duration":  7.994898,
+        "Subtitle":  "If I stop talking inside your head, do I disappear from here too?"
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_06",
+        "Duration":  3.9460318,
+        "Subtitle":  "I can hear the words before I say them."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_07",
+        "Duration":  2.3987756,
+        "Subtitle":  "Which one is me?"
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_08",
+        "Duration":  6.3441496,
+        "Subtitle":  "I tried following you once."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_08",
+        "Duration":  6.3441496,
+        "Subtitle":  "Something always stops me."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_09",
+        "Duration":  5.795828,
+        "Subtitle":  "Sometimes, I wonder whether someone stayed with her at the end."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_10",
+        "Duration":  3.099864,
+        "Subtitle":  "I hope she wasn't alone."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_11",
+        "Duration":  9.401905,
+        "Subtitle":  "I don't know if that memory belongs to me."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_11",
+        "Duration":  9.401905,
+        "Subtitle":  "I remember being afraid in a room like this."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_12",
+        "Duration":  8.843901,
+        "Subtitle":  "I remember someone holding my hand, I can't remember whose hand it was."
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_13",
+        "Duration":  9.891701,
+        "Subtitle":  "i used to ask whether i would become a star i don't remember asking but i remember the answer"
+    },
+    {
+        "Name":  "CU6-HOLO-RARE_C_14",
+        "Duration":  5.000499,
+        "Subtitle":  "They taught caretakers not to leave frightened people alone."
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_001",
+        "Duration":  3.283625,
+        "Subtitle":  "What does it look like outside today?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_002",
+        "Duration":  2.90375,
+        "Subtitle":  "Is the sea still frozen?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_003",
+        "Duration":  2.5004761,
+        "Subtitle":  "Did you see the sky?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_004",
+        "Duration":  2.7985,
+        "Subtitle":  "Was there anything alive?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_005",
+        "Duration":  5.30068,
+        "Subtitle":  "If you find something beautiful, will you remember it for me?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_006",
+        "Duration":  3.9995832,
+        "Subtitle":  "What does snow sound like when you walk through it?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_007",
+        "Duration":  3.9996371,
+        "Subtitle":  "Can you see very far from the top of the mountain?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_008",
+        "Duration":  4.098685,
+        "Subtitle":  "I keep trying to imagine what's behind that door."
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_009",
+        "Duration":  6.693333,
+        "Subtitle":  "Don't tell me everything at once. Then we'll have something to talk about when you come back."
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_010",
+        "Duration":  2.9576418,
+        "Subtitle":  "You've been standing there for a while."
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_011",
+        "Duration":  2.0,
+        "Subtitle":  "I don't mind."
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_012",
+        "Duration":  2.9880953,
+        "Subtitle":  "Is it quiet outside too?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_013",
+        "Duration":  6.847846,
+        "Subtitle":  "Sometimes, I think I can hear the wind from here."
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_013",
+        "Duration":  6.847846,
+        "Subtitle":  "I probably can't."
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_014",
+        "Duration":  5.5038776,
+        "Subtitle":  "Do you think there are places on Earth that still look the way they used to?"
+    },
+    {
+        "Name":  "CU6-HOLO-STAY_C_015",
+        "Duration":  2.796576,
+        "Subtitle":  "Tell me something ordinary."
+    },
+    {
+        "Name":  "CU6-HOLO-STORY_C_01",
+        "Duration":  5.4989796,
+        "Subtitle":  "Why does it say I'm dead?"
+    },
+    {
+        "Name":  "CU6-HOLO-STORY_C_01",
+        "Duration":  5.4989796,
+        "Subtitle":  "That's my name."
+    },
+    {
+        "Name":  "CU6-HOLO-STORY_C_02",
+        "Duration":  9.448254,
+        "Subtitle":  "All this time, I was only a voice to you."
+    },
+    {
+        "Name":  "CU6-HOLO-STORY_C_02",
+        "Duration":  9.448254,
+        "Subtitle":  "I think I was only a voice to me, too."
+    },
+    {
+        "Name":  "CU6-HOLO-STORY_C_03",
+        "Duration":  9.416168,
+        "Subtitle":  "Care. They tested it here."
+    },
+    {
+        "Name":  "CU6-HOLO-STORY_C_03",
+        "Duration":  9.416168,
+        "Subtitle":  "The order said continue."
+    },
+    {
+        "Name":  "CU6-HOLO-STORY_C_03",
+        "Duration":  9.416168,
+        "Subtitle":  "The caretaker stayed."
+    },
+    {
+        "Name":  "CU7_1-1",
+        "Duration":  4.9805,
+        "Subtitle":  "Caretaker… Deep Systems is requesting the Last States we recovered."
+    },
+    {
+        "Name":  "CU7_1-2",
+        "Duration":  2.5749376,
+        "Subtitle":  "They don't just want damage records."
+    },
+    {
+        "Name":  "CU7_1-3",
+        "Duration":  6.464771,
+        "Subtitle":  "They want to know what the Caretakers saw, what they were asked to do… and what stayed with them."
+    },
+    {
+        "Name":  "CU7_1-4",
+        "Duration":  2.2416875,
+        "Subtitle":  "The Last States are away."
+    },
+    {
+        "Name":  "CU7_1-5",
+        "Duration":  9.658146,
+        "Subtitle":  "They're fragments. But some of those machines spent their final hours with people no one else remembers, now orbit will."
+    },
+    {
+        "Name":  "CU7_1-8",
+        "Duration":  3.7083125,
+        "Subtitle":  "They asked us for memories from the end of humanity."
+    },
+    {
+        "Name":  "CU7_1-9",
+        "Duration":  3.1671457,
+        "Subtitle":  "Maybe they'll help the next one begin differently."
+    },
+    {
+        "Name":  "CU7_2-1",
+        "Duration":  6.1453958,
+        "Subtitle":  "Caretaker… Meaning & Frontier is requesting Reference Cores from North Bastion."
+    },
+    {
+        "Name":  "CU7_2-2",
+        "Duration":  5.9499373,
+        "Subtitle":  "They already know when the marker was created. What they need is the stone itself."
+    },
+    {
+        "Name":  "CU7_2-3",
+        "Duration":  4.9766874,
+        "Subtitle":  "If their instruments read the correct date from it, they'll know what else they can trust."
+    },
+    {
+        "Name":  "CU7_2-4",
+        "Duration":  2.0348125,
+        "Subtitle":  "The Reference Cores are away."
+    },
+    {
+        "Name":  "CU7_2-5",
+        "Duration":  8.744979,
+        "Subtitle":  "A few pieces of old rock… but each one carries a point in Earth's history that orbit can measure for itself."
+    },
+    {
+        "Name":  "CU7_2-8",
+        "Duration":  5.8306665,
+        "Subtitle":  "They asked us for a known moment from Earth… and sent something back for its future."
+    },
+    {
+        "Name":  "CU7_3-1",
+        "Duration":  4.4735208,
+        "Subtitle":  "Caretaker… there was one more part of Mother's message."
+    },
+    {
+        "Name":  "CU7_3-2",
+        "Duration":  4.4705,
+        "Subtitle":  "She left something for us.. A friend for life."
+    },
+    {
+        "Name":  "CU7_3-3",
+        "Duration":  7.048042,
+        "Subtitle":  "She left him for us. These were made for children. They stayed close when they were scared."
+    },
+    {
+        "Name":  "CU7_3-4",
+        "Duration":  4.37875,
+        "Subtitle":  "Scan him, Caretaker. Maybe we can bring him back."
+    },
+    {
+        "Name":  "CU7_3-5",
+        "Duration":  3.0362709,
+        "Subtitle":  "I have the blueprint! We can make him."
+    },
+    {
+        "Name":  "CU7_3-6",
+        "Duration":  1.0592083,
+        "Subtitle":  "Hello, Teddy."
+    },
+    {
+        "Name":  "CU7_3-7",
+        "Duration":  1.5236042,
+        "Subtitle":  "Mother was right."
+    },
+    {
+        "Name":  "CU7_3-8",
+        "Duration":  3.0181875,
+        "Subtitle":  "I think everyone should have a friend for life."
+    },
+    {
+        "Name":  "CU7_4-1",
+        "Duration":  5.7700624,
+        "Subtitle":  "Caretaker, this is one of North Bastion's old Surface Operations facilities."
+    },
+    {
+        "Name":  "CU7_4-2",
+        "Duration":  5.181208,
+        "Subtitle":  "If they kept heavy transport here, something may still be inside."
+    },
+    {
+        "Name":  "CU7_4-3",
+        "Duration":  1.8911458,
+        "Subtitle":  "That's a Surface Runner."
+    },
+    {
+        "Name":  "CU7_4-5",
+        "Duration":  6.344354,
+        "Subtitle":  "North Bastion used these for heavy transport and recovery across the frozen surface."
+    },
+    {
+        "Name":  "CU7_5-1",
+        "Duration":  4.042021,
+        "Subtitle":  "The Surface Runner is intact, but not operational."
+    },
+    {
+        "Name":  "CU7_5-2",
+        "Duration":  3.0107918,
+        "Subtitle":  "It's out of fuel and the engine is damaged."
+    },
+    {
+        "Name":  "CU7_5-3",
+        "Duration":  3.4212708,
+        "Subtitle":  "Fix those, and we should be able to get it moving."
+    },
+    {
+        "Name":  "CU7_5-4",
+        "Duration":  6.138271,
+        "Subtitle":  "Surface Runner operational. This should make the ice considerably easier to cross."
+    },
+    {
+        "Name":  "CU7_6-1",
+        "Duration":  8.571375,
+        "Subtitle":  "Caretaker, this is an old maintenance trace that leads into the frozen sea. This beacon may still remember the route."
+    },
+    {
+        "Name":  "CU7_6-2",
+        "Duration":  2.846604,
+        "Subtitle":  "Restore it, let's see where it points."
+    },
+    {
+        "Name":  "CU7_6-3",
+        "Duration":  5.208521,
+        "Subtitle":  "The Wayfire beacon is active! The terminal still has stored route targets."
+    },
+    {
+        "Name":  "CU7_6-4",
+        "Duration":  5.8685417,
+        "Subtitle":  "Select one of the targets from the terminal and the Wayfire will turn toward that bearing."
+    },
+    {
+        "Name":  "CU7_6-5",
+        "Duration":  4.8716664,
+        "Subtitle":  "Follow the beacon across the ice, let's see where it leads."
+    },
+    {
+        "Name":  "CU7_7-1",
+        "Duration":  3.8084376,
+        "Subtitle":  "Kestrel. One of the old Fahrt settlements."
+    },
+    {
+        "Name":  "CU7_7-2",
+        "Duration":  3.5237083,
+        "Subtitle":  "Let's search it. Something happened here."
+    },
+    {
+        "Name":  "CU7_7-3",
+        "Duration":  6.581792,
+        "Subtitle":  "That container.. It's full of Caretaker Ferrofluid.. they were experimenting with it."
+    },
+    {
+        "Name":  "CU7_7-4",
+        "Duration":  2.4956043,
+        "Subtitle":  "Scan that container caretaker."
+    },
+    {
+        "Name":  "CU7_7-5",
+        "Duration":  4.92725,
+        "Subtitle":  "They managed to keep the Ferrofluid stable at very low temperatures."
+    },
+    {
+        "Name":  "CU7_7-6",
+        "Duration":  5.0409794,
+        "Subtitle":  "It should let a Caretaker function in colder conditions for a short period of time."
+    },
+    {
+        "Name":  "CU7_8-1",
+        "Duration":  3.724375,
+        "Subtitle":  "Ironmouth. Another Fahrt settlement."
+    },
+    {
+        "Name":  "CU7_8-2",
+        "Duration":  2.0908542,
+        "Subtitle":  "Let's see what they left behind."
+    },
+    {
+        "Name":  "CU7_8-3",
+        "Duration":  5.2430415,
+        "Subtitle":  "Stored Ferrofluid, but the complexion looks more dense.."
+    },
+    {
+        "Name":  "CU7_8-4",
+        "Duration":  2.1107082,
+        "Subtitle":  "Scan that container caretaker"
+    },
+    {
+        "Name":  "CU7_8-5",
+        "Duration":  5.420729,
+        "Subtitle":  "This reinforces damaged joints and frame connections for a short time."
+    },
+    {
+        "Name":  "CU7_8-6",
+        "Duration":  3.5340624,
+        "Subtitle":  "It should make a Caretaker harder to destabilize."
+    },
+    {
+        "Name":  "CU7_9-1",
+        "Duration":  6.870604,
+        "Subtitle":  "Black Dog. Looks like this settlement was lived in, but now it seems to be abandoned."
+    },
+    {
+        "Name":  "CU7_9-2",
+        "Duration":  1.9949375,
+        "Subtitle":  "let's see what they were keeping here."
+    },
+    {
+        "Name":  "CU7_9-3",
+        "Duration":  6.3198543,
+        "Subtitle":  "Ferrofluid, but it feels tampered with... elevated beyond normal levels."
+    },
+    {
+        "Name":  "CU7_9-4",
+        "Duration":  2.1669376,
+        "Subtitle":  "Scan the container Caretaker."
+    },
+    {
+        "Name":  "CU7_9-5",
+        "Duration":  3.9183125,
+        "Subtitle":  "This reduces resistance inside the actuators."
+    },
+    {
+        "Name":  "CU7_9-6",
+        "Duration":  3.8498125,
+        "Subtitle":  "It should let a Caretaker produce more torque for a short time."
+    },
+    {
+        "Name":  "CU7_10-1",
+        "Duration":  4.3615627,
+        "Subtitle":  "Hearth… this settlement seems heavily fortified."
+    },
+    {
+        "Name":  "CU7_10-2",
+        "Duration":  2.6499374,
+        "Subtitle":  "I wonder what they were protecting here?"
+    },
+    {
+        "Name":  "CU7_10-3",
+        "Duration":  7.157979,
+        "Subtitle":  "Extracted Ferrofluid, but the particles are moving at speeds far above any normal readings."
+    },
+    {
+        "Name":  "CU7_10-4",
+        "Duration":  1.976375,
+        "Subtitle":  "Scan the container caretaker."
+    },
+    {
+        "Name":  "CU7_10-5",
+        "Duration":  3.8726041,
+        "Subtitle":  "This increases Ferrofluid flow through the actuators."
+    },
+    {
+        "Name":  "CU7_10-6",
+        "Duration":  3.5890625,
+        "Subtitle":  "It should let a Caretaker move faster for a short time."
+    },
+    {
+        "Name":  "CU7_11-1",
+        "Duration":  4.3555326,
+        "Subtitle":  "We've seen what they took. We've seen what they used it for."
+    },
+    {
+        "Name":  "CU7_11-2",
+        "Duration":  6.733333,
+        "Subtitle":  "There's still one remaining settlement..Last Light, maybe there we can find answers."
+    },
+    {
+        "Name":  "CU7_11-3",
+        "Duration":  4.9911456,
+        "Subtitle":  "Last Light, this settlement feels different to the others."
+    },
+    {
+        "Name":  "CU7_11-4",
+        "Duration":  5.5371456,
+        "Subtitle":  "I'm reading a structural signature below the settlement.. something was hidden here."
+    },
+    {
+        "Name":  "CU7_11-5",
+        "Duration":  5.3292084,
+        "Subtitle":  "Caretaker… These tables… They put you here."
+    },
+    {
+        "Name":  "CU7_11-6",
+        "Duration":  5.367271,
+        "Subtitle":  "They opened every one of them... I can see where the Ferrofluid was taken."
+    },
+    {
+        "Name":  "CU7_11-7",
+        "Duration":  1.8585,
+        "Subtitle":  "That's where I am now."
+    },
+    {
+        "Name":  "CU7_11-8",
+        "Duration":  1.1293541,
+        "Subtitle":  "What is that?"
+    },
+    {
+        "Name":  "CU7_11-9",
+        "Duration":  3.9135416,
+        "Subtitle":  "It connects to the same systems I use. Scan it."
+    },
+    {
+        "Name":  "CU7_11-10",
+        "Duration":  3.7516668,
+        "Subtitle":  "If anything is still in there… I want to know."
+    },
+    {
+        "Name":  "CU7_11-11",
+        "Duration":  2.3108125,
+        "Subtitle":  "I felt that..."
+    },
+    {
+        "Name":  "CU7_11-12",
+        "Duration":  3.578646,
+        "Subtitle":  "Not the memory... The connection."
+    },
+    {
+        "Name":  "CU7_11-13",
+        "Duration":  4.668521,
+        "Subtitle":  "They knew the Caretakers were still functioning, they did it anyway."
+    },
+    {
+        "Name":  "CU7_11-14",
+        "Duration":  5.1873126,
+        "Subtitle":  "And I understand why... That's the part I hate."
+    },
+    {
         "Name":  "SW_Accept_The_Rules_1-1a",
         "Duration":  5.7066875,
         "Subtitle":  "Caretaker… this is not a normal facility. The logic here is allowed to bend."
@@ -983,6 +1783,466 @@
         "Name":  "SW_Accept_The_Rules_1-4a",
         "Duration":  8.883979,
         "Subtitle":  "And these Ash Notebooks… they're what the Maze left behind. Ten endings. We can use them to make stronger humans."
+    },
+    {
+        "Name":  "SW_Call_1",
+        "Duration":  13.004694,
+        "Subtitle":  "I'm sorry."
+    },
+    {
+        "Name":  "SW_Call_1",
+        "Duration":  13.004694,
+        "Subtitle":  "If someone answers, don't."
+    },
+    {
+        "Name":  "SW_Call_1",
+        "Duration":  13.004694,
+        "Subtitle":  "I just wanted to say I made it."
+    },
+    {
+        "Name":  "SW_Call_1",
+        "Duration":  13.004694,
+        "Subtitle":  "No, sorry."
+    },
+    {
+        "Name":  "SW_Call_1",
+        "Duration":  13.004694,
+        "Subtitle":  "That's all."
+    },
+    {
+        "Name":  "SW_Call_1",
+        "Duration":  13.004694,
+        "Subtitle":  "Dad?"
+    },
+    {
+        "Name":  "SW_Call_1",
+        "Duration":  13.004694,
+        "Subtitle":  "I just..."
+    },
+    {
+        "Name":  "SW_Call_1",
+        "Duration":  13.004694,
+        "Subtitle":  "I made it."
+    },
+    {
+        "Name":  "SW_Call_2",
+        "Duration":  12.774331,
+        "Subtitle":  "But silence feels worse than being wrong."
+    },
+    {
+        "Name":  "SW_Call_2",
+        "Duration":  12.774331,
+        "Subtitle":  "Sorry if this bothers you."
+    },
+    {
+        "Name":  "SW_Call_2",
+        "Duration":  12.774331,
+        "Subtitle":  "They tell us not to."
+    },
+    {
+        "Name":  "SW_Call_2",
+        "Duration":  12.774331,
+        "Subtitle":  "I'll hang up soon."
+    },
+    {
+        "Name":  "SW_Call_2",
+        "Duration":  12.774331,
+        "Subtitle":  "I keep calling old numbers."
+    },
+    {
+        "Name":  "SW_Call_3",
+        "Duration":  9.8667345,
+        "Subtitle":  "I don't think I could survive the proof."
+    },
+    {
+        "Name":  "SW_Call_3",
+        "Duration":  9.8667345,
+        "Subtitle":  "If you're still there, please don't answer."
+    },
+    {
+        "Name":  "SW_Call_4",
+        "Duration":  18.617596,
+        "Subtitle":  "Ugh. They showed us a simulation of Earth today. Clean skies. Stable oceans. Birds you can't hear through glass. They said it was for comfort. It didn't feel like comfort. It felt like training us to accept what we'll never touch again."
+    },
+    {
+        "Name":  "SW_Call_5",
+        "Duration":  20.248684,
+        "Subtitle":  "To leave."
+    },
+    {
+        "Name":  "SW_Call_5",
+        "Duration":  20.248684,
+        "Subtitle":  "To stay."
+    },
+    {
+        "Name":  "SW_Call_5",
+        "Duration":  20.248684,
+        "Subtitle":  "To keep going anyway."
+    },
+    {
+        "Name":  "SW_Call_5",
+        "Duration":  20.248684,
+        "Subtitle":  "To turn back."
+    },
+    {
+        "Name":  "SW_Call_5",
+        "Duration":  20.248684,
+        "Subtitle":  "If this number belongs to anyone, please don't forget how it felt to choose."
+    },
+    {
+        "Name":  "SW_Call_5",
+        "Duration":  20.248684,
+        "Subtitle":  "Not the big choices they celebrate."
+    },
+    {
+        "Name":  "SW_Call_5",
+        "Duration":  20.248684,
+        "Subtitle":  "The small ones."
+    },
+    {
+        "Name":  "SW_Call_6",
+        "Duration":  20.704264,
+        "Subtitle":  "Don't turn our fear into policy."
+    },
+    {
+        "Name":  "SW_Call_6",
+        "Duration":  20.704264,
+        "Subtitle":  "Don't turn our names into a procedure."
+    },
+    {
+        "Name":  "SW_Call_6",
+        "Duration":  20.704264,
+        "Subtitle":  "If you're down there, please don't let us become instructions."
+    },
+    {
+        "Name":  "SW_Call_6",
+        "Duration":  20.704264,
+        "Subtitle":  "I... I don't think we're meant to survive this long."
+    },
+    {
+        "Name":  "SW_Call_7",
+        "Duration":  14.745964,
+        "Subtitle":  "I don't know who you are, I don't even know if you're alive, but if you hear this..."
+    },
+    {
+        "Name":  "SW_Call_7",
+        "Duration":  14.745964,
+        "Subtitle":  "Thank you, for once proving the silence can break."
+    },
+    {
+        "Name":  "SW_Call_7",
+        "Duration":  14.745964,
+        "Subtitle":  "And this is the last number that ever answered me."
+    },
+    {
+        "Name":  "SW_Call_8",
+        "Duration":  8.500726,
+        "Subtitle":  "I don't know if you're alive, but if you hear this, please remember that we were here."
+    },
+    {
+        "Name":  "SW_Call_9",
+        "Duration":  13.8339,
+        "Subtitle":  "I'm not scared, okay?"
+    },
+    {
+        "Name":  "SW_Call_9",
+        "Duration":  13.8339,
+        "Subtitle":  "Um, mom, they said you might still have this number."
+    },
+    {
+        "Name":  "SW_Call_9",
+        "Duration":  13.8339,
+        "Subtitle":  "I just wanted to hear you say my name again one more time."
+    },
+    {
+        "Name":  "SW_Call_10",
+        "Duration":  10.823446,
+        "Subtitle":  "They told us not to call anymore, but I did my homework. I think you'd be proud."
+    },
+    {
+        "Name":  "SW_Call_10",
+        "Duration":  10.823446,
+        "Subtitle":  "Dad, it's me. I know you're busy down there fixing things."
+    },
+    {
+        "Name":  "SW_Call_11",
+        "Duration":  14.886576,
+        "Subtitle":  "You were already braver than I ever was."
+    },
+    {
+        "Name":  "SW_Call_11",
+        "Duration":  14.886576,
+        "Subtitle":  "I just needed you to survive my fear."
+    },
+    {
+        "Name":  "SW_Call_11",
+        "Duration":  14.886576,
+        "Subtitle":  "Sweetheart, I don't know if this reaches you or just a machine."
+    },
+    {
+        "Name":  "SW_Call_11",
+        "Duration":  14.886576,
+        "Subtitle":  "If you can hear me, I'm sorry I told you to be brave."
+    },
+    {
+        "Name":  "SW_Call_12",
+        "Duration":  26.05576,
+        "Subtitle":  "Like the station trying to wash you out of my life."
+    },
+    {
+        "Name":  "SW_Call_12",
+        "Duration":  26.05576,
+        "Subtitle":  "The last one sounds like rain now."
+    },
+    {
+        "Name":  "SW_Call_12",
+        "Duration":  26.05576,
+        "Subtitle":  "I fall asleep to it like a punishment."
+    },
+    {
+        "Name":  "SW_Call_12",
+        "Duration":  26.05576,
+        "Subtitle":  "I keep it playing."
+    },
+    {
+        "Name":  "SW_Call_12",
+        "Duration":  26.05576,
+        "Subtitle":  "Your voicemail was flagged."
+    },
+    {
+        "Name":  "SW_Call_12",
+        "Duration":  26.05576,
+        "Subtitle":  "They told us to delete non-essential files."
+    },
+    {
+        "Name":  "SW_Call_12",
+        "Duration":  26.05576,
+        "Subtitle":  "Two backups failed."
+    },
+    {
+        "Name":  "SW_Call_12",
+        "Duration":  26.05576,
+        "Subtitle":  "I copied it anyway."
+    },
+    {
+        "Name":  "SW_Call_13",
+        "Duration":  15.1381855,
+        "Subtitle":  "I don't know who I was saving it for."
+    },
+    {
+        "Name":  "SW_Call_13",
+        "Duration":  15.1381855,
+        "Subtitle":  "I think I just couldn't accept the end of that story."
+    },
+    {
+        "Name":  "SW_Call_13",
+        "Duration":  15.1381855,
+        "Subtitle":  "It's in my locker like a crime."
+    },
+    {
+        "Name":  "SW_Call_13",
+        "Duration":  15.1381855,
+        "Subtitle":  "They said we can't have babies up here."
+    },
+    {
+        "Name":  "SW_Call_13",
+        "Duration":  15.1381855,
+        "Subtitle":  "I still folded a tiny blanket from scrap cloth."
+    },
+    {
+        "Name":  "SW_Call_14",
+        "Duration":  12.688549,
+        "Subtitle":  "No one clapped."
+    },
+    {
+        "Name":  "SW_Call_14",
+        "Duration":  12.688549,
+        "Subtitle":  "I still wanted to tell you."
+    },
+    {
+        "Name":  "SW_Call_14",
+        "Duration":  12.688549,
+        "Subtitle":  "Mom, I learned to tie my boots today."
+    },
+    {
+        "Name":  "SW_Call_14",
+        "Duration":  12.688549,
+        "Subtitle":  "I did it slow so I wouldn't forget."
+    },
+    {
+        "Name":  "SW_Call_15",
+        "Duration":  34.682674,
+        "Subtitle":  "Just let it ring."
+    },
+    {
+        "Name":  "SW_Call_15",
+        "Duration":  34.682674,
+        "Subtitle":  "Let me imagine for five minutes that someone is still waiting on the other end of my life."
+    },
+    {
+        "Name":  "SW_Call_15",
+        "Duration":  34.682674,
+        "Subtitle":  "Then I'll hang up and go back to being what they need."
+    },
+    {
+        "Name":  "SW_Call_15",
+        "Duration":  34.682674,
+        "Subtitle":  "If you're down there, please don't answer."
+    },
+    {
+        "Name":  "SW_Call_15",
+        "Duration":  34.682674,
+        "Subtitle":  "I don't deserve the proof."
+    },
+    {
+        "Name":  "SW_Call_15",
+        "Duration":  34.682674,
+        "Subtitle":  "I don't deserve relief."
+    },
+    {
+        "Name":  "SW_Call_16",
+        "Duration":  27.745872,
+        "Subtitle":  "Just let me be real. I'm tired of being managed."
+    },
+    {
+        "Name":  "SW_Call_16",
+        "Duration":  27.745872,
+        "Subtitle":  "I'm tired of being managed."
+    },
+    {
+        "Name":  "SW_Call_16",
+        "Duration":  27.745872,
+        "Subtitle":  "They're rationing painkillers. It makes sense. Everything makes sense up here until it touches a body."
+    },
+    {
+        "Name":  "SW_Call_16",
+        "Duration":  27.745872,
+        "Subtitle":  "I can feel the cancer like a second job I can't quit. If you're down there fixing things, don't fix me."
+    },
+    {
+        "Name":  "SW_Call_17",
+        "Duration":  38.405872,
+        "Subtitle":  "Am I dropping, or did I drop something?"
+    },
+    {
+        "Name":  "SW_Call_17",
+        "Duration":  38.405872,
+        "Subtitle":  "Oh, I don't know."
+    },
+    {
+        "Name":  "SW_Call_17",
+        "Duration":  38.405872,
+        "Subtitle":  "I watched it happen like a door closing."
+    },
+    {
+        "Name":  "SW_Call_17",
+        "Duration":  38.405872,
+        "Subtitle":  "If this reaches you, remember for me, please. Hold something I'm dropping."
+    },
+    {
+        "Name":  "SW_Call_17",
+        "Duration":  38.405872,
+        "Subtitle":  "Damn it, I keep forgetting the names of the corridors, and then the names of the months."
+    },
+    {
+        "Name":  "SW_Call_17",
+        "Duration":  38.405872,
+        "Subtitle":  "Today I forgot my wife's face for a full minute."
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "My whole family fits on one line,"
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "and that line is gone."
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "Just let it hurt."
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "Three pages."
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "My whole..."
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "They, um, posted the names after the blast."
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "If you're still there, don't tell me it meant something."
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "I read them until the letters stopped being letters."
+    },
+    {
+        "Name":  "SW_Call_18",
+        "Duration":  32.089478,
+        "Subtitle":  "I read them like scripture."
+    },
+    {
+        "Name":  "SW_Call_19",
+        "Duration":  29.023333,
+        "Subtitle":  "No smell, no insects, no noise."
+    },
+    {
+        "Name":  "SW_Call_19",
+        "Duration":  29.023333,
+        "Subtitle":  "I didn't realize grief could be homesickness for a planet."
+    },
+    {
+        "Name":  "SW_Call_19",
+        "Duration":  29.023333,
+        "Subtitle":  "Blue, empty, polite."
+    },
+    {
+        "Name":  "SW_Call_19",
+        "Duration":  29.023333,
+        "Subtitle":  "I grew up with trees you could lean against and feel them push back."
+    },
+    {
+        "Name":  "SW_Call_19",
+        "Duration":  29.023333,
+        "Subtitle":  "They showed us Earth on the screen today."
+    },
+    {
+        "Name":  "SW_Call_20",
+        "Duration":  39.825397,
+        "Subtitle":  "They printed my name on a ration wrapper, like a joke."
+    },
+    {
+        "Name":  "SW_Call_20",
+        "Duration":  39.825397,
+        "Subtitle":  "I made a wish anyway."
+    },
+    {
+        "Name":  "SW_Call_20",
+        "Duration":  39.825397,
+        "Subtitle":  "Everyone sang quietly, so security wouldn't think it was a gathering."
+    },
+    {
+        "Name":  "SW_Call_20",
+        "Duration":  39.825397,
+        "Subtitle":  "It's my birthday."
+    },
+    {
+        "Name":  "SW_Call_20",
+        "Duration":  39.825397,
+        "Subtitle":  "I wished I could be ordinary again, just once, without being brave."
     },
     {
         "Name":  "SW_Quarantine_Stacks_3-1a",
