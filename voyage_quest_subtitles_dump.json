@@ -2678,5 +2678,95 @@
         "Name":  "SW_The_Signal_Chain_5-5_Radio",
         "Duration":  15.401417,
         "Subtitle":  "Do not send it.\r\nDo not spread it.\r\nDo not answer it.\r\nDo not answer it.\r\nIf you hear me, walk away.\r\nIf you hear me, walk away."
+    },
+    {
+        "Name":  "VO_FieldContinuance_01",
+        "Duration":  8.968979,
+        "Subtitle":  "Caretaker, Field Continuance is requesting a Calibration Cube. They're using the old reference data to establish reliable conditions."
+    },
+    {
+        "Name":  "VO_FieldContinuance_02",
+        "Duration":  7.0176044,
+        "Subtitle":  "Before we can grow a garden, we need to know we can keep it alive. They think these old experiments can help."
+    },
+    {
+        "Name":  "VO_FieldContinuance_03",
+        "Duration":  6.111,
+        "Subtitle":  "One hundred meters in every direction. All this space, just to measure one condition."
+    },
+    {
+        "Name":  "VO_FieldContinuance_04",
+        "Duration":  4.059375,
+        "Subtitle":  "I wonder how many people worked here before everything went quiet."
+    },
+    {
+        "Name":  "VO_FieldContinuance_05",
+        "Duration":  6.2966456,
+        "Subtitle":  "Reference accepted. Whatever this place was built for, it still remembers how to do its job."
+    },
+    {
+        "Name":  "VO_FieldContinuance_06",
+        "Duration":  3.3515625,
+        "Subtitle":  "A Calibration Cube. Still intact."
+    },
+    {
+        "Name":  "VO_FieldContinuance_07",
+        "Duration":  6.723229,
+        "Subtitle":  "Something made to measure the old world. Perhaps now it can help us build the new one."
+    },
+    {
+        "Name":  "VO_FieldContinuance_08",
+        "Duration":  4.4963126,
+        "Subtitle":  "The cube is on its way. Field Continuance can continue its work."
+    },
+    {
+        "Name":  "VO_FieldContinuance_09",
+        "Duration":  7.330271,
+        "Subtitle":  "All these rooms. All these measurements. And what comes back to Earth is something alive."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_01",
+        "Duration":  8.418979,
+        "Subtitle":  "Caretaker, there's a sealed PROJECT CROSSING section on the east side of the Lazarus Complex. We should investigate."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_02",
+        "Duration":  4.385646,
+        "Subtitle":  "A smaller Transfer Gate.... local installations."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_03",
+        "Duration":  7.4111457,
+        "Subtitle":  "Strange. The original research documentation is mostly fifty years of recovered data."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_04",
+        "Duration":  6.4301877,
+        "Subtitle":  "The address is visible beyond the glass. The connection should still be possible. Power the Gate."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_05",
+        "Duration":  3.4901874,
+        "Subtitle":  "Connection established. No calibration errors."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_06",
+        "Duration":  5.857146,
+        "Subtitle":  "These systems have been inactive for a very long time. That was a remarkably clean opening."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_07",
+        "Duration":  4.766104,
+        "Subtitle":  "Scan the blueprint Caretaker, We may be able to reproduce these."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_08",
+        "Duration":  6.6825,
+        "Subtitle":  "Local Transfer Gate construction is available, no unresolved tolerances, no missing components."
+    },
+    {
+        "Name":  "VO_LocalTransferGate_09",
+        "Duration":  4.2211666,
+        "Subtitle":  "Nothing left to discover....That seems unlikely."
     }
 ]

@@ -1,5 +1,5 @@
 ﻿{
-    "build_number":  "Early Access - 0.11.0.655503",
+    "build_number":  "Early Access - 0.12.0.656598",
     "data":  [
                  {
                      "id":  "DA_Log_1",
@@ -3044,6 +3044,193 @@
                                    ]
                  },
                  {
+                     "id":  "DA_Log_74",
+                     "title":  "HIGHEST PEAK",
+                     "description":  "Author: Tomas Varek",
+                     "footer":  "",
+                     "fragments":  [
+                                       {
+                                           "id":  "DA_Log_74:VoyageLogFragment_0",
+                                           "title":  "Location: North Bastion",
+                                           "description":  "The Present\nI wanted to give him something that wasn\u0027t food, heat, or another promise about tomorrow. So, I found our two old sleds buried under a pile behind the maintenance lockers. Spent the whole night getting their runners straight enough to use again."
+                                       },
+                                       {
+                                           "id":  "DA_Log_74:VoyageLogFragment_1",
+                                           "title":  "Morning",
+                                           "description":  "I woke him before the lights came on. The room was freezing, and he didn\u0027t want to leave his blankets. I told him we were going sledding; he got dressed before I even finished explaining."
+                                       },
+                                       {
+                                           "id":  "DA_Log_74:VoyageLogFragment_2",
+                                           "title":  "Outside",
+                                           "description":  "We put on every warm layer we still had and stepped outside, each carrying a sled. I closed our quarters behind us and just stood there looking back at the door longer than I intended. He grabbed my hand and pulled me toward the mountain."
+                                       },
+                                       {
+                                           "id":  "DA_Log_74:VoyageLogFragment_3",
+                                           "title":  "The Climb",
+                                           "description":  "We trudged upward, dragging our sleds behind us. He talked almost the entire way, stopping every few minutes to point at something in the snow or complain that I was too slow. I let him lead."
+                                       },
+                                       {
+                                           "id":  "DA_Log_74:VoyageLogFragment_4",
+                                           "title":  "Almost There",
+                                           "description":  "The climb took much longer than it used to. We rested whenever he wanted, shared what little we had to drink, and kept going. Near the top, he took my hand again without saying a word."
+                                       },
+                                       {
+                                           "id":  "DA_Log_74:VoyageLogFragment_5",
+                                           "title":  "The Highest Peak",
+                                           "description":  "We reached the highest point above North Bastion just as the sun dropped orange across the frozen sea. For a moment, we stood there holding hands, our two sleds beside us, looking out over everything. He wanted to start sledding immediately. I asked him for a minute first."
+                                       },
+                                       {
+                                           "id":  "DA_Log_74:VoyageLogFragment_6",
+                                           "title":  "One Last Ride",
+                                           "description":  "Then, we sat side by side down on our sleds. He counted to three and laughed because I started too early. Finally, we pushed off together down the mountain."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "DA_Log_75",
+                     "title":  "NORTH BASTION SURFACE OPERATIONS",
+                     "description":  "Vehicle: Surface Runner 03",
+                     "footer":  "",
+                     "fragments":  [
+                                       {
+                                           "id":  "DA_Log_75:VoyageLogFragment_0",
+                                           "title":  "Operator: E. Vanninen",
+                                           "description":  "Source: Personal maintenance log / local terminal archive\nRunner 03\nRunner 03 returned from Ridge Service with its rear steering half-frozen again. Nothing serious. We heated the linkage, changed a seal, and had the runner ready again before lunch. This garage was built around this machine. After twelve years, I know most of its problems before the warning lights do. The left front tire has a slow leak, the cab heater smells of burnt metal and plastic, and the driver\u0027s door has to be lifted slightly before it will latch. None of that has stopped it working."
+                                       },
+                                       {
+                                           "id":  "DA_Log_75:VoyageLogFragment_1",
+                                           "title":  "The Winter of ’96",
+                                           "description":  "In the winter of ’96, the runner stopped being just a utility vehicle. Heating failed across our section for three whole days. The temperature inside plummeted until it nearly matched the outside. Fortunately, Runner 03 still had fuel, so we kept its engine turning and opened its service panels to release the waste heat into the bay. By the second night, twenty-three people were sleeping around it. Someone used the maintenance plate to heat soup. Others dried wet clothing on its railings. Two children slept in the cab because it was the warmest spot in the entire building. For those three days, the Runner wasn\u0027t just a transport. It was home."
+                                       },
+                                       {
+                                           "id":  "DA_Log_75:VoyageLogFragment_2",
+                                           "title":  "Afterward",
+                                           "description":  "Once the heating came back online, life returned to normal. Supplies went out, equipment needing repair came back, and crews crossed the ice. Whatever job came over the radio, we did it. Nobody talked much about those three days. But I never painted over the scratches the children made in the cab. I never replaced the bent side railing where people hung their wet clothes. There are cleaner ways to maintain this machine. I just stopped caring about keeping it clean."
+                                       },
+                                       {
+                                           "id":  "DA_Log_75:VoyageLogFragment_3",
+                                           "title":  "Nonessential",
+                                           "description":  "The shutdown order arrived this morning. Surface Operations has been suspended indefinitely. We\u0027re instructed to transfer our remaining diesel to Emergency Utilities. Anything useful in Runner 03 must be reassigned to systems still classified as essential. The Runner itself has been categorized as a NONESSENTIAL MOBILE ASSET, only approved for dismantlement.\n\nI read that line twice.\n\nMachine counts as essential only when someone important needs it."
+                                       },
+                                       {
+                                           "id":  "DA_Log_75:VoyageLogFragment_4",
+                                           "title":  "The Cylinder",
+                                           "description":  "Utilities arrived that afternoon with the proper authorization. They took one engine cylinder and asked me to prep our remaining diesel for transfer. I let them have the cylinder, but told them our transfer pump had frozen. I said we\u0027d have to deal with the fuel transfer tomorrow.\n\nThe pump works perfectly though.\n\nThey probably knew that and decided not to argue."
+                                       },
+                                       {
+                                           "id":  "DA_Log_75:VoyageLogFragment_5",
+                                           "title":  "Storage",
+                                           "description":  "I spent the rest of the day prepping Runner 03 for long-term storage instead of dismantling it. I treated the fuel, isolated the batteries, drained the exposed heat loops, and checked the hydraulics. The engine already needs repair from last season\u0027s work, and it won\u0027t run without the missing cylinder. Nothing here is beyond fixing though. Someone with the right tools, fuel, and a little patience could bring it back to life. That\u0027s more than I can say for most things in North Bastion now."
+                                       },
+                                       {
+                                           "id":  "DA_Log_75:VoyageLogFragment_6",
+                                           "title":  "Closing the Garage",
+                                           "description":  "They\u0027re cutting heat to this building tomorrow. I placed Runner 03 back in the center position, closed the service pit, and returned all tools to the side cabinet. After disconnecting the garage supply, I stood beside the machine for a long while before shutting the outer door. I kept thinking about that one winter. Twenty-three of us sleeping around the machine, children in its cab, heating soup beside the engine. Everyone complained about the noise but complaining meant we were still alive. I finally closed the door. It felt less like shutting a garage and more like leaving a house for the last time."
+                                       },
+                                       {
+                                           "id":  "DA_Log_75:VoyageLogFragment_7",
+                                           "title":  "For Whoever Finds It",
+                                           "description":  "I don\u0027t know if anyone will ever open these doors again. Runner 03 needs fuel, an engine repair, and one cylinder. That\u0027s all.\n\nI couldn\u0027t keep North Bastion running, and I couldn\u0027t stop them taking most of what was left, but I managed to leave this one thing intact. For one winter, this machine kept us warm when there was nowhere else to go. It carried us afterward, and now I\u0027m leaving it here for somebody I will never meet.\n\nI put a note inside the cab where the next driver will see it.\n\nTAKE CARE OF IT.\n\nFor a little while, it took care of us."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "DA_Log_76",
+                     "title":  "WAYFIRE OPERATOR ARCHIVE",
+                     "description":  "Operator: Mike Isles",
+                     "footer":  "",
+                     "fragments":  [
+                                       {
+                                           "id":  "DA_Log_76:VoyageLogFragment_0",
+                                           "title":  "Location: North Bastion Wayfire Station",
+                                           "description":  "Source: Personnel notes / route-control archive / final radio recording\n1. Coastal Beacon\nPersonnel notes mention that Isles first saw a navigation beacon as a child while visiting the coast with his grandfather. He later recalled asking why the light kept turning when no ships were visible on the horizon.\n\nHis grandfather replied that ships come and go, storms rise and fall, but somebody had to keep the light turning. He ended with a phrase Isles apparently remembered for the rest of his life:\n\n“On it goes.”"
+                                       },
+                                       {
+                                           "id":  "DA_Log_76:VoyageLogFragment_1",
+                                           "title":  "2. Wayfire Operator",
+                                           "description":  "Isles later became one of the operators assigned to the large navigation beacon above North Bastion. The installation had a formal technical designation, but over time the Fahrt settlements began using another name: Wayfire.\n\nThe work of an operator was straightforward. A vessel called in for a bearing, Isles selected the stored coordinates, and the beacon slowly turned until its red beam pointed across the frozen sea toward the requested destination.\n\nHe reportedly liked the job because it was simple to understand.\n\nSomeone needed a way. He pointed the light."
+                                       },
+                                       {
+                                           "id":  "DA_Log_76:VoyageLogFragment_2",
+                                           "title":  "3. The Busy Years",
+                                           "description":  "Archived route traffic shows periods of time when several settlements used Wayfire on an almost continuous basis. Kestrel called for supply routes. Black Dog for recovery work. Hearth for safe crossings between exposed sections of ice.\n\nIsles grew familiar with their voices long before he physically met many of the people behind them. In heavy weather, he had almost no visibility from his mountain position, yet his radio chattered endlessly. As long as sailors needed bearings, the sea felt inhabited."
+                                       },
+                                       {
+                                           "id":  "DA_Log_76:VoyageLogFragment_3",
+                                           "title":  "4. Fewer Calls",
+                                           "description":  "During the final winter, the number of Wayfire requests steadily declined. Early records blamed storms, damaged radios, and power shortages. Later records stopped giving reasons.\n\nIsles continued pointing Wayfire toward settlements even when he received no confirmation back. Position logs show several instances when he left the beam pointed at an unresponsive target longer than procedure required.\n\nNo fault was recorded. He simply chose not to turn the light away."
+                                       },
+                                       {
+                                           "id":  "DA_Log_76:VoyageLogFragment_4",
+                                           "title":  "5. Last Operator",
+                                           "description":  "As North Bastion emptied, Isles permanently moved into the Wayfire station. The lower facilities were losing heat and power, but the beacon station remained partially self-sufficient.\n\nHe continued his nightly routine unchanged. He always called the Fahrt settlements in the same order and waited for their responses.\n\nKestrel. Ironmouth. Black Dog. Hearth. Last Light.\n\nOver time, their replies ceased, one by one."
+                                       },
+                                       {
+                                           "id":  "DA_Log_76:VoyageLogFragment_5",
+                                           "title":  "6. Final Contact",
+                                           "description":  "The last surviving route recording contains only two human voices: Isles at Wayfire and one unidentified operator somewhere out on the frozen sea.\n\nThey briefly discussed battery charge, the weather, and their remaining heat. Nothing urgent was requested. No new bearing was needed.\n\nThe second voice suddenly cut out. Isles called again several times, but he received no response.\n\nFor the first time in the surviving Wayfire records, the operator had power and a functioning beacon, but no one to request a destination."
+                                       },
+                                       {
+                                           "id":  "DA_Log_76:VoyageLogFragment_6",
+                                           "title":  "7. Final Route Recording",
+                                           "description":  "The beacon remained active long after the final call. Mechanical logs show the assembly continued its slow sweep as Isles left the radio channel open, microphone live.\n\nAfter a long silence, he spoke.\n\nISLES: “My grandfather used to say something when there wasn\u0027t much else to say.”\n\n[18 seconds of wind, radio noise, and beacon machinery]\n\nISLES: “On it goes.”\n\nThe channel remained open. A few seconds later, Isles began to sing."
+                                       },
+                                       {
+                                           "id":  "DA_Log_76:VoyageLogFragment_7",
+                                           "title":  "8. Last Transmission",
+                                           "description":  "The recording contains no introduction or explanation. Isles sang alone from the top of North Bastion while Wayfire continued sweeping its red beam across the frozen sea. His voice grew weaker toward the end, but he managed to finish the song.\n\nAfter that, the only audible elements were his breathing, the radio static, and the slow mechanical sounds of the beacon. The station lost power shortly after.\n\nWayfire continued moving for several minutes on its remaining systems.\n\nThen, the light stopped."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "DA_Log_77",
+                     "title":  "RECOVERED PERSONAL LOG",
+                     "description":  "Name: Elias Venn",
+                     "footer":  "",
+                     "fragments":  [
+                                       {
+                                           "id":  "DA_Log_77:VoyageLogFragment_0",
+                                           "title":  "Origin: Hearth",
+                                           "description":  "Recovered from: Fahrt route settlements\n1. The Last Walk\nHearth lost another heating loop this morning. Nobody argued about it. The crew simply carried the blankets out and moved everyone into rooms that still had heat. Then, they sealed the corridor. We\u0027ve done this so many times now that nobody needed instructions anymore.\n\nI\u0027m leaving tomorrow. Kestrel first, then Black Dog. Ironmouth too, if the weather allows it. There\u0027s probably nothing left worth bringing home. I know that, but I\u0027m going anyway.\n\nPeople here talk about those other places constantly, as if they belong to another world. The old routes, the recovery crews, and the first winters, when every vessel still answered their radio.\n\nI want to see them one last time before the snow buries it all."
+                                       },
+                                       {
+                                           "id":  "DA_Log_77:VoyageLogFragment_1",
+                                           "title":  "2. Warm Here",
+                                           "description":  "One of my earliest memories is following my mother through Hearth. I saw a red circle-cross painted beside a door and asked her what it meant. She touched it and said, “It means, ‘Warm here.’” That told me everything.\n\nAfter that, whenever I spotted the mark, I knew what I would find on the other side. Light. Wet clothes drying. People sitting without coats. Maybe hot soup. I\u0027d find a place you could take your gloves off and feel your fingers again.\n\nMuch later, I learned about Caretakers and their ferrofluid. For years, I thought my mother hid this knowledge from me."
+                                       },
+                                       {
+                                           "id":  "DA_Log_77:VoyageLogFragment_2",
+                                           "title":  "3. Kestrel",
+                                           "description":  "Kestrel is smaller than the stories make it seem. Most of the place has disappeared under the ice and snow. What remains feels more like a shipwreck rather than a place people once called home.\n\nThe markings here are crude. They painted little strokes next to the circles. As a child, I never understood them. Standing in Kessel\u0027s old recovery area, I finally worked out their meaning. They were used to count something that had been removed. They counted containers of ferrofluid recovered from dead Caretakers.\n\nThe red mark from my childhood memories didn\u0027t begin as a promise of warmth. It began here as a record of something being opened.\n\nBefore leaving, I added one small stroke next to an old mark. It meant nothing in their system. I just wanted to leave a trace of my visit."
+                                       },
+                                       {
+                                           "id":  "DA_Log_77:VoyageLogFragment_3",
+                                           "title":  "4. Black Dog",
+                                           "description":  "At Black Dog, I found symbols throughout the vessel running along the pipe system. They appeared beside pumps and valves, branched out to follow the junctions, and passed through the bulkheads.\n\nOnce I understood what I was seeing, the whole place became an open book. Kestrel drained the ferrofluid, but Black Dog learned what to do with it. They built their machinery around it because everything else froze. Pumps that should\u0027ve stopped kept working. Circulation systems survived winters they were never designed to endure.\n\nHere at Black Dog, the marks stopped being records of what was taken and became instructions for keeping everything alive.\n\nBefore leaving, I painted a little stroke near one of the symbols. I\u0027m beginning to understand why."
+                                       },
+                                       {
+                                           "id":  "DA_Log_77:VoyageLogFragment_4",
+                                           "title":  "5. The Lie",
+                                           "description":  "I spent the night inside Black Dog thinking about my mother. I used to believe “warm here” was a lie adults told children because the truth was too ugly. Now I realize she told me exactly what the marks meant.\n\nKestrel admitted something was being taken. Black Dog indicated that it was being used. Hearth revealed the purpose, to create a room where a child could sleep without freezing.\n\nThese markings never possessed any individual meaning. I simply had been taught only the last part."
+                                       },
+                                       {
+                                           "id":  "DA_Log_77:VoyageLogFragment_5",
+                                           "title":  "6. Ironmouth",
+                                           "description":  "The journey to Ironmouth was nearly the end of me. The wind erased the route behind me, and twice I thought about turning back. Inside, I found the old symbols everywhere. Some were painted carefully. Others were etched into steel, probably after they ran out of paint.\n\nI found one peculiar mark next to a frozen doorway; the mark had been etched so deeply that its groove caught my glove in passing. No one remains who needs the information these symbols once carried. Still, somebody kept etching them.\n\nI added my own stroke next to theirs. In that moment, I finally understood what I\u0027d been doing all along. The marks weren\u0027t instructional. Not really. They became something else.\n\nThey meant someone had been here. Someone tried to make this place survivable. Someone believed another might arrive who will also need to know where to go and what to do.\n\nPerhaps, that’s why these markings have become sacred. Not because anyone believes the symbols hold power, but because they\u0027re the only things left to show that someone cared whether you made it safely through the door."
+                                       },
+                                       {
+                                           "id":  "DA_Log_77:VoyageLogFragment_6",
+                                           "title":  "7. Home",
+                                           "description":  "The return trip took longer than the journey out. Hearth is darker now. Only two sections still have proper heating. The door from my childhood memory is still there. Beneath years of paint, I found the same red circle-cross I asked my mother about.\n\nI remember standing in front of it. Back then, the mark was almost at my eye level.\n\nI added the same little stroke I left at Kestrel, Black Dog, and Ironmouth. Then, underneath it I wrote:\n\nWARM HERE\n\nThe room behind the door is cold now. I didn\u0027t care. I wrote it anyway."
+                                       },
+                                       {
+                                           "id":  "DA_Log_77:VoyageLogFragment_7",
+                                           "title":  "8. Final Entry",
+                                           "description":  "I\u0027m sorry.\n\nI know that means little now, but I am. I tried to be useful. I tried to carry what needed carrying, to stay when somebody was afraid to be alone, to give away the warmer blanket when I could manage without it. I tried to believe there would always be one more repair. One more room we could keep open. One more morning when somebody would answer the radio.\n\nFor years, I blamed the people who came before us. I thought they had used up everything and left us here at the end of the world with nothing. Then, I walked through what they left behind.\n\nThey knew.\n\nThey knew what those marks cost. They knew what had been opened, drained, and used to keep the pumps turning. But, they still kept painting the symbols.\n\nVery little remains here now. Some food. Some power. Heat for a while longer. I fought as long as I knew how. I don\u0027t know if that made any difference, but I did.\n\nI just wish there had been more for all of us.\n\nI keep thinking about my childhood and my mother explaining the mark. It feels like somebody else\u0027s life. That was fifteen years ago. I\u0027m nineteen now. That\u0027s the strange part. Reading what I just wrote, I sound like an old man.\n\nMaybe I am. Maybe nineteen years is old here.\n\nIf somebody finds these words, follow the marks. They don\u0027t promise that you\u0027ll be safe. They don\u0027t even promise warmth when you arrive. All they mean is that somebody was there before you.\n\nSomebody tried. For as long as they could, they kept the room warm.\n\nWARM HERE\n"
+                                       }
+                                   ]
+                 },
+                 {
                      "id":  "DA_Log_Final_Entries_Caretaker",
                      "title":  "Final Entries - Caretaker",
                      "description":  "Final entries for caretaker units",
@@ -3052,402 +3239,402 @@
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_0",
                                            "title":  "Human Interaction",
-                                           "description":  "Residents slept beside the service pipes because they were warmer than the rooms.\n\nNeural Etch\nKEEP THE PIPES WARM."
+                                           "description":  "Residents slept beside the service pipes because they were warmer than the rooms.\n\nNeural Etch\nFIND THE WARM PLACE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_1",
                                            "title":  "Human Interaction",
-                                           "description":  "A technician repaired the same circulation pump eleven times instead of abandoning the section.\n\nNeural Etch\nREPAIR IT AGAIN."
+                                           "description":  "A technician apologized to the Caretaker every time he asked it to carry something heavy.\n\nNeural Etch\nTELL THEM IT DOES NOT HURT."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_2",
                                            "title":  "Human Interaction",
-                                           "description":  "Workers carried drinking water by hand after the distribution system failed.\n\nNeural Etch\nFLOW MUST CONTINUE."
+                                           "description":  "A child refused to enter the shelter until her toy was brought inside first.\n\nNeural Etch\nBRING THE TOY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_3",
                                            "title":  "Human Interaction",
-                                           "description":  "A mechanic used parts from three failed machines to keep one heater operating.\n\nNeural Etch\nONE WORKING SYSTEM IS ENOUGH."
+                                           "description":  "Two engineers shared one pair of heated gloves between alternating work shifts.\n\nNeural Etch\nSHARE HEAT."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_4",
                                            "title":  "Human Interaction",
-                                           "description":  "People moved their beds every night to whichever room still had functioning heat.\n\nNeural Etch\nMOVE THEM TOWARD HEAT."
+                                           "description":  "A woman reset the wall clock after every power failure so dinner could still be at six.\n\nNeural Etch\nKEEP SIX O’CLOCK."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_5",
                                            "title":  "Human Interaction",
-                                           "description":  "A technician kept a failing generator running by listening to its vibration instead of trusting the damaged sensors.\n\nNeural Etch\nLISTEN TO THE MACHINE."
+                                           "description":  "A worker kept speaking to a dead terminal long after the communication link had failed.\n\nNeural Etch\nRESPONSE NOT REQUIRED."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_6",
                                            "title":  "Human Interaction",
-                                           "description":  "When the lights returned after two days, people applauded before going back to work.\n\nNeural Etch\nRESTORE LIGHT EARLY."
+                                           "description":  "People applauded when the corridor lights came back on, then quietly continued evacuating.\n\nNeural Etch\nRESTORE LIGHT FIRST."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_7",
                                            "title":  "Human Interaction",
-                                           "description":  "A maintenance crew sealed half the ventilation network so the remaining rooms could still breathe.\n\nNeural Etch\nSAVE THE ROOMS STILL OCCUPIED."
+                                           "description":  "A man gave half his ration to someone who was too sick to eat it.\n\nNeural Etch\nGIVE IT ANYWAY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_8",
                                            "title":  "Human Interaction",
-                                           "description":  "A worker refused to shut down the last water purifier even after its motor began damaging itself.\n\nNeural Etch\nLET IT BREAK WHILE RUNNING."
+                                           "description":  "Several people straightened the chairs before leaving a room they knew they would never return to.\n\nNeural Etch\nLEAVE THE ROOM IN ORDER."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_9",
                                            "title":  "Human Interaction",
-                                           "description":  "The maintenance crew kept repairing systems in sections already scheduled for abandonment.\n\nNeural Etch\nDO NOT STOP BEFORE THEY LEAVE."
+                                           "description":  "A frightened worker held the Caretaker’s hand until the emergency siren stopped.\n\nNeural Etch\nDO NOT MOVE YOUR HAND."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_10",
                                            "title":  "Human Interaction",
-                                           "description":  "Passengers kept reorganizing their luggage while the launch schedule slipped again.\n\nNeural Etch\nKEEP SOMETHING ORDERED."
+                                           "description":  "A child kept asking whether there would be trees where they were going.\n\nNeural Etch\nANSWER WITH HOPE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_11",
                                            "title":  "Human Interaction",
-                                           "description":  "The launch system continued repeating emergency requests long after no controller remained to answer them.\n\nNeural Etch\nSTOP THE LOOP WHEN NO ONE ANSWERS."
+                                           "description":  "Elderly passengers wrote letters to people who had not been selected for evacuation.\n\nNeural Etch\nHELP THEM SEND GOODBYE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_12",
                                            "title":  "Human Interaction",
-                                           "description":  "An offshore engineer kept sending repair requests for pumps and bearings that were repeatedly deferred.\n\nNeural Etch\nFIX DEFERRED FIRST."
+                                           "description":  "People repeatedly unpacked and repacked the same luggage while waiting for launch.\n\nNeural Etch\nKEEP THE HANDS BUSY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_13",
                                            "title":  "Human Interaction",
-                                           "description":  "North Deep Intake kept operating through missing parts, worn machinery, and repairs that never arrived.\n\nNeural Etch\nFAILURE ARRIVES IN PIECES."
+                                           "description":  "After every successful launch, the waiting hall became quieter instead of happier.\n\nNeural Etch\nSTAY DURING THE SILENCE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_14",
                                            "title":  "Human Interaction",
-                                           "description":  "A designer turned the failure pattern of a real water facility into a game about pressure, delay, and unstable foundations.\n\nNeural Etch\nSIMULATE BEFORE FAILURE."
+                                           "description":  "A maintenance engineer kept sending repair requests even after every one was marked DEFERRED.\n\nNeural Etch\nASK AGAIN."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_15",
                                            "title":  "Human Interaction",
-                                           "description":  "A dying singer completed one final recording even as his own lungs were failing.\n\nNeural Etch\nFINISH THE SIGNAL."
+                                           "description":  "A couple chose a home with one extra bedroom for a future they assumed would come.\n\nNeural Etch\nLEAVE ONE ROOM FOR LATER."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_16",
                                            "title":  "Human Interaction",
-                                           "description":  "Engineers designed solar and launch systems to keep operating after their maintenance crews were gone.\n\nNeural Etch\nDESIGN FOR ABSENCE."
+                                           "description":  "A woman studied anonymous behavioral graphs and recognized the final hours of the man she loved.\n\nNeural Etch\nREMEMBER WHO THE DATA WAS."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_17",
                                            "title":  "Human Interaction",
-                                           "description":  "Maintenance teams kept structures coated with Oceanmark White while nearby marine life disappeared.\n\nNeural Etch\nPRESERVE THE SYSTEM, NOT THE SURFACE."
+                                           "description":  "A dying singer gave one final performance so his voice could travel where he could not.\n\nNeural Etch\nSEND THE VOICE FORWARD."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_18",
                                            "title":  "Human Interaction",
-                                           "description":  "People took comfort in immaculate walls even while the world outside those walls was collapsing.\n\nNeural Etch\nCLEAN DOES NOT MEAN HEALTHY."
+                                           "description":  "After the final note, the singer simply said, “It is done.”\n\nNeural Etch\nLET THE END BE COMPLETE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_19",
                                            "title":  "Human Interaction",
-                                           "description":  "The crew kept a failing intake station online until the last available pump overloaded and the lower deck flooded.\n\nNeural Etch\nKEEP ONE PUMP IN RESERVE."
+                                           "description":  "People found comfort in walls that remained perfectly white while the world outside was dying.\n\nNeural Etch\nLET THEM HAVE THE WHITE ROOM."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_20",
                                            "title":  "Human Interaction",
-                                           "description":  "Technicians inspected the Arch foundations after every high-energy pulse because tiny shifts changed the geometry of the entire system.\n\nNeural Etch\nCHECK THE FOUNDATION AGAIN."
+                                           "description":  "The first human test subject asked whether the transfer harness was really necessary, then stood still while the same twisted shoulder buckle was corrected twice.\n\nNeural Etch\nFIX THE BUCKLE FIRST."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_21",
                                            "title":  "Human Interaction",
-                                           "description":  "Cooling crews refused activation until the superconducting coils returned fully to operating temperature.\n\nNeural Etch\nCOLD FIRST. FIELD SECOND."
+                                           "description":  "Someone left a nearly empty cup of coffee beside Console 6 before the first human trial. Nobody admitted it was theirs, and nobody threw it away.\n\nNeural Etch\nLEAVE IT UNTIL THEY RETURN."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_22",
                                            "title":  "Human Interaction",
-                                           "description":  "Engineers replaced individual phase-control modules rather than tolerate one drifting sector.\n\nNeural Etch\nALL SECTORS TOGETHER."
+                                           "description":  "During final synchronization, one technician kept touching the crooked pen clipped to her pocket.\n\nNeural Etch\nLET THEM KEEP THE SMALL ROUTINE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_23",
                                            "title":  "Human Interaction",
-                                           "description":  "Metrology crews measured thermal expansion and vibration before correcting the Arch geometry.\n\nNeural Etch\nMEASURE BEFORE CORRECTING."
+                                           "description":  "Before stepping through the open Gate, the test subject flexed his right hand three times.\n\nNeural Etch\nWAIT FOR THE THIRD TIME."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_24",
                                            "title":  "Human Interaction",
-                                           "description":  "Calibration technicians checked local gravity and frame motion before allowing the Anchor solution to settle.\n\nNeural Etch\nKNOW WHERE THE GATE IS."
+                                           "description":  "After returning safely, the test subject compared Crossing to accidentally missing a stair. The room laughed harder than the joke deserved.\n\nNeural Etch\nLET THEM LAUGH AFTER."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_25",
                                            "title":  "Human Interaction",
-                                           "description":  "Timing specialists compared both Gate clocks before every transfer, even after dozens of clean runs.\n\nNeural Etch\nTHE CLOCKS MUST AGREE."
+                                           "description":  "Someone wrote the stair-step description on the whiteboard beneath the phase calculations. The equations were erased the next morning. The sentence was not.\n\nNeural Etch\nKEEP THE HUMAN SENTENCE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_26",
                                            "title":  "Human Interaction",
-                                           "description":  "Power crews charged local storage slowly for hours before releasing the activation pulse in seconds.\n\nNeural Etch\nCHARGE SLOWLY. RELEASE QUICKLY."
+                                           "description":  "Several researchers asked to hold the first ceramic object that had crossed before it was cut apart for analysis.\n\nNeural Etch\nLET THEM TOUCH THE PROOF."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_27",
                                            "title":  "Human Interaction",
-                                           "description":  "Operators refused to begin a transfer unless the stored reserve could sustain both activation and emergency stabilization.\n\nNeural Etch\nSTORE ENOUGH TO ABORT."
+                                           "description":  "When the first maintenance machine returned through the Gate under its own power, a technician greeted it as if it had been away for days.\n\nNeural Etch\nWELCOME BACK."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_28",
                                            "title":  "Human Interaction",
-                                           "description":  "Environmental crews sampled pressure, gas, temperature, radiation, and particulates on both sides before opening the route to people.\n\nNeural Etch\nMEASURE BOTH SIDES."
+                                           "description":  "A calibration technician finished his checks, climbed to the upper service platform, and stayed there looking at the stars instead of going home.\n\nNeural Etch\nDO NOT INTERRUPT THE SKY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_29",
                                            "title":  "Human Interaction",
-                                           "description":  "During failed activations, engineers dumped the field rather than save the experiment at the cost of the Arch.\n\nNeural Etch\nLOSE THE FIELD. SAVE THE FRAME."
+                                           "description":  "Two technicians argued over the last chocolate bar, then spent the rest of the shift talking about what the world had been like before either of them remembered it.\n\nNeural Etch\nSAVE SOMETHING SMALL FOR LATER."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_30",
                                            "title":  "Human Interaction",
-                                           "description":  "The first unexplained field anomaly was tested for months as a possible instrumentation fault before anyone trusted it.\n\nNeural Etch\nPROVE THE SENSOR WRONG FIRST."
+                                           "description":  "Eero Salminen kept asking whether Control could hear him while his clock advanced far faster than theirs.\n\nNeural Etch\nANSWER EVERY TIME YOU CAN."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_31",
                                            "title":  "Human Interaction",
-                                           "description":  "After the first physical object crossed successfully, engineers cut it apart to verify that success had not hidden damage.\n\nNeural Etch\nVERIFY AFTER SUCCESS."
+                                           "description":  "Only one clear reply from Control reached the trapped technician. He answered it immediately.\n\nNeural Etch\nONE ANSWER STILL COUNTS."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_32",
                                            "title":  "Human Interaction",
-                                           "description":  "After the Split Object Incident, crews installed multiple independent occupancy systems around the aperture.\n\nNeural Etch\nNEVER TRUST ONE SENSOR."
+                                           "description":  "The incoming audio arrived too quickly to hear in order, so one operator began marking the fragments that sounded like questions.\n\nNeural Etch\nFIND THE QUESTIONS FIRST."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_33",
                                            "title":  "Human Interaction",
-                                           "description":  "Engineers celebrated when stable openings finally lasted longer than one second.\n\nNeural Etch\nONE SECOND CAN BE A MILESTONE."
+                                           "description":  "A technician kept one audio channel open after the telemetry flood became impossible to follow.\n\nNeural Etch\nKEEP ONE CHANNEL HUMAN."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_34",
                                            "title":  "Human Interaction",
-                                           "description":  "The first major cargo test used an ordinary equipment pallet instead of a specially prepared laboratory object.\n\nNeural Etch\nTEST THE BORING LOAD."
+                                           "description":  "When the trapped technician stopped giving technical observations, the control room became quieter even though the data rate kept increasing.\n\nNeural Etch\nSILENCE CAN ARRIVE BEFORE THE SIGNAL ENDS."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_35",
                                            "title":  "Human Interaction",
-                                           "description":  "The first autonomous machine trial was not considered complete until the machine crossed, worked at the destination, and returned.\n\nNeural Etch\nTEST RETURN, NOT ARRIVAL."
+                                           "description":  "The final intelligible word in the accelerated audio was “Äiti.”\n\nNeural Etch\nREMEMBER THE LAST WORD."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_36",
                                            "title":  "Human Interaction",
-                                           "description":  "Before the first human transfer, an engineer found the same pressure limit written three different ways in the checklist and corrected all three.\n\nNeural Etch\nONE LIMIT. ONE VALUE."
+                                           "description":  "Nobody on the shift wanted the technician’s locker cleared after the incident.\n\nNeural Etch\nDO NOT EMPTY IT YET."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_37",
                                            "title":  "Human Interaction",
-                                           "description":  "Gate B failed its first alignment cycle. The team cleared the fault and reran the complete alignment instead of resuming midway.\n\nNeural Etch\nFAILED ONCE. START AGAIN."
+                                           "description":  "The staff remained at their consoles after life signs ended because the branch was still transmitting.\n\nNeural Etch\nSTAY UNTIL THE SIGNAL STOPS."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_38",
                                            "title":  "Human Interaction",
-                                           "description":  "The metrology ring detected foundation drift small enough to be invisible to the crew but large enough to invalidate the Anchor solution.\n\nNeural Etch\nINVISIBLE STILL MOVES THE GATE."
+                                           "description":  "Engineers stopped using the official incident number and called it The Long Five Seconds instead.\n\nNeural Etch\nPEOPLE NAME WHAT THEY CANNOT CARRY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_39",
                                            "title":  "Human Interaction",
-                                           "description":  "A maintenance crew replaced a healthy-looking cryogenic valve because its response time had changed by a fraction of a second.\n\nNeural Etch\nSLOW IS ALSO FAILURE."
+                                           "description":  "The first new chronology checklist had a handwritten note beside its approval box: “Listen to the person, not only the clock.”\n\nNeural Etch\nLISTEN TO BOTH."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_40",
                                            "title":  "Human Interaction",
-                                           "description":  "Crossing Engineers trained across power, cooling, timing, calibration, shutdown, and human-transfer safety because no subsystem could be treated alone.\n\nNeural Etch\nTHE GATE IS ALL OF ITS SYSTEMS."
+                                           "description":  "A senior Crossing Engineer kept one hand on a trainee’s shoulder while the trainee inserted a Continuity Token for the first time.\n\nNeural Etch\nSTAY UNTIL IT LOCKS."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_41",
                                            "title":  "Human Interaction",
-                                           "description":  "Master commissioning data moved into physical Continuity Tokens after network data could no longer be trusted completely.\n\nNeural Etch\nOFFLINE CAN BE SAFER."
+                                           "description":  "Technicians began tapping the physical Token against the console before insertion even though the gesture had no technical purpose.\n\nNeural Etch\nRITUAL CAN HOLD THE HAND STEADY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_42",
                                            "title":  "Human Interaction",
-                                           "description":  "Operational Gates moved critical replacement parts before the systems waiting for them failed.\n\nNeural Etch\nMOVE THE PART BEFORE THE STOP."
+                                           "description":  "A medical shipment crossed while the people waiting beside the Gate were told their own transfer would have to wait.\n\nNeural Etch\nWATCH THE ONES WHO STAY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_43",
                                            "title":  "Human Interaction",
-                                           "description":  "As superconducting materials became scarce, crews salvaged usable field components from Gates that would never open again.\n\nNeural Etch\nSALVAGE THE COILS."
+                                           "description":  "Families wrote names and short messages on crates of replacement parts being sent to facilities they would never visit.\n\nNeural Etch\nCARGO CAN CARRY A GOODBYE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_44",
                                            "title":  "Human Interaction",
-                                           "description":  "A new Gate was refused commissioning when the site could provide power but not reliable cooling.\n\nNeural Etch\nPOWER WITHOUT COOLING IS NO GATE."
+                                           "description":  "A specialist crossed alone because adding one companion would exceed the approved energy allocation.\n\nNeural Etch\nDO NOT PRETEND ALONE IS EASY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_45",
                                            "title":  "Human Interaction",
-                                           "description":  "When central support disappeared, local engineers wrote increasingly detailed procedures for whoever inherited the next shift.\n\nNeural Etch\nDOCUMENT FOR THE NEXT SHIFT."
+                                           "description":  "Crews waiting for a Gate opening slept in chairs facing the empty aperture so they would not miss the call.\n\nNeural Etch\nWAKE THEM GENTLY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_46",
                                            "title":  "Human Interaction",
-                                           "description":  "Isolated facilities maintained their own Anchor references after the central synchronization network stopped answering.\n\nNeural Etch\nKEEP A LOCAL REFERENCE."
+                                           "description":  "The crew that commissioned the final Gate scratched their initials inside a service panel where normal inspections would never see them.\n\nNeural Etch\nLET THEM LEAVE A NAME."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_47",
                                            "title":  "Human Interaction",
-                                           "description":  "Crews scheduled Gate charging around the hours when the failing local grid could tolerate the load.\n\nNeural Etch\nCHARGE WHEN THE GRID CAN BREATHE."
+                                           "description":  "After central support disappeared, local operators kept transmitting status reports into a network that no longer acknowledged them.\n\nNeural Etch\nKEEP SPEAKING FOR A WHILE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_48",
                                            "title":  "Human Interaction",
-                                           "description":  "Technicians maintained cryogenic loops, timing cores, metrology, and occupancy sensors through months when no transfer was requested.\n\nNeural Etch\nREADINESS IS MAINTENANCE."
+                                           "description":  "One isolated facility used its last safe opening to send a replacement cooling valve instead of evacuating the people operating the Gate.\n\nNeural Etch\nTHEY CHOSE THE NEXT SHIFT."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_49",
                                            "title":  "Human Interaction",
-                                           "description":  "At the end, one crew kept an inactive Gate cold and calibrated because nobody had officially told them it would never open again.\n\nNeural Etch\nMAINTAIN UNTIL THE LAST ORDER CHANGES."
+                                           "description":  "When the final local Gate stopped answering, an operator left the console powered and the chair pulled out.\n\nNeural Etch\nLEAVE A PLACE FOR RETURN."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_50",
                                            "title":  "Human Interaction",
-                                           "description":  "The quarantine towers were built with steep stairs, tiny huts, and minimal piers but no reliable supply system.\n\nNeural Etch\nSHELTER WITHOUT SUPPLY IS NOT SHELTER."
+                                           "description":  "A child waved goodbye from an unmarked transfer boat even though nobody was left on the pier to wave back.\n\nNeural Etch\nWAVE BACK."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_51",
                                            "title":  "Human Interaction",
-                                           "description":  "Residents tracked water, food, heat, injuries, weather, and sea state through scheduled AM transmissions.\n\nNeural Etch\nSTANDARDIZE WHAT MUST SURVIVE STATIC."
+                                           "description":  "A father told his daughter they were being transferred somewhere they could be healed.\n\nNeural Etch\nLET THE CHILD KEEP THAT VERSION."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_52",
                                            "title":  "Human Interaction",
-                                           "description":  "The prayer format kept messages short enough to remain understandable through interference.\n\nNeural Etch\nSTRUCTURE PRESERVES SIGNAL."
+                                           "description":  "The first reply from another Stack was only a thin voice through static. A child smiled as if someone had handed him a blanket.\n\nNeural Etch\nA VOICE CAN BE WARMTH."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_53",
                                            "title":  "Human Interaction",
-                                           "description":  "Every Stack named another Stack in its closing blessing.\n\nNeural Etch\nNETWORK HEALTH INCLUDES THE NEXT NODE."
+                                           "description":  "People began calling their radio reports prayers because saying “status report” made the silence harder to bear.\n\nNeural Etch\nUSE THE WORD THAT HELPS."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_54",
                                            "title":  "Human Interaction",
-                                           "description":  "Weather and drift information were shared as offerings because practical data kept distant platforms alive.\n\nNeural Etch\nSHARE CONDITIONS FIRST."
+                                           "description":  "Every prayer required a confession, even on days when the speaker could think of nothing they had done wrong.\n\nNeural Etch\nLISTEN WITHOUT JUDGEMENT."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_55",
                                            "title":  "Human Interaction",
-                                           "description":  "Official maps treated occupied towers as hazards rather than inhabited locations.\n\nNeural Etch\nMAP THE PEOPLE, NOT ONLY THE ROCK."
+                                           "description":  "One platform blessed another every night despite never having seen the people living there.\n\nNeural Etch\nCARE DOES NOT REQUIRE MEETING."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_56",
                                            "title":  "Human Interaction",
-                                           "description":  "Supply runs were recorded as weather-buoy maintenance or hazard disposal.\n\nNeural Etch\nFALSE LABELS BREAK MAINTENANCE."
+                                           "description":  "People learned each other’s voices through static long before they knew what anyone looked like.\n\nNeural Etch\nVOICE IS ENOUGH TO KNOW SOMEONE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_57",
                                            "title":  "Human Interaction",
-                                           "description":  "Tiny populations made entire inhabited platforms easy to omit from logistics planning.\n\nNeural Etch\nSMALL DEMAND IS STILL DEMAND."
+                                           "description":  "A daughter asked why they did not simply transmit their coordinates and ask for rescue.\n\nNeural Etch\nDO NOT ANSWER TOO QUICKLY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_58",
                                            "title":  "Human Interaction",
-                                           "description":  "When resupply failed, the prayer network became the only functioning connection between the towers.\n\nNeural Etch\nKEEP THE LOW-TECH CHANNEL."
+                                           "description":  "A speaker continued the prayer sequence after he no longer expected anyone to answer.\n\nNeural Etch\nSPEAK IT ANYWAY."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_59",
                                            "title":  "Human Interaction",
-                                           "description":  "The last transmissions continued using the same structured sequence even when there was almost nothing left to report.\n\nNeural Etch\nPROCEDURE CAN OUTLAST SUPPORT."
+                                           "description":  "A dying man tried to remember his daughter’s laugh and admitted he was inventing parts of it.\n\nNeural Etch\nKEEP THE VERSION HE HAS."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_60",
                                            "title":  "Human Interaction",
-                                           "description":  "Late engines were modified to burn crude, bunker residue, and improvised hydrocarbon blends.\n\nNeural Etch\nIF IT BURNS, TEST IT."
+                                           "description":  "A handler noticed one subject waiting beside the correct maintenance hatch until someone understood what it wanted.\n\nNeural Etch\nNOTICE THE WAITING."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_61",
                                            "title":  "Human Interaction",
-                                           "description":  "Dirty diesel produced ash and corrosion, but crews accepted the damage because pumps still started.\n\nNeural Etch\nPLAN FOR THE DAMAGE YOU ACCEPT."
+                                           "description":  "One subject refused the enclosure associated with sedation after experiencing it only once.\n\nNeural Etch\nFEAR REMEMBERS THE ROOM."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_62",
                                            "title":  "Human Interaction",
-                                           "description":  "Old fuel stockpiles returned to service after cleaner systems failed.\n\nNeural Etch\nKEEP THE LEGACY CONNECTIONS SERVICEABLE."
+                                           "description":  "The subjects changed their melodies depending on which handler entered the wing.\n\nNeural Etch\nTHE SONG CAN BE A NAME."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_63",
                                            "title":  "Human Interaction",
-                                           "description":  "Refineries reopened with reduced staff and almost no purification capability.\n\nNeural Etch\nSIMPLIFY BEFORE SHUTDOWN."
+                                           "description":  "A subject repeated the same motif for days after another subject failed to return.\n\nNeural Etch\nABSENCE HAS A SOUND."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_64",
                                            "title":  "Human Interaction",
-                                           "description":  "Maintenance crews judged fuel by whether it ignited, not by whether it met its original specification.\n\nNeural Etch\nFUNCTION CAN REPLACE PURITY."
+                                           "description":  "One subject stood between a juvenile and the handler gate until sedation forced it aside.\n\nNeural Etch\nPROTECTION DOES NOT REQUIRE LANGUAGE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_65",
                                            "title":  "Human Interaction",
-                                           "description":  "Soot accumulation increased while cleaning intervals stretched farther apart.\n\nNeural Etch\nDIRTY FUEL SHORTENS THE NEXT INTERVAL."
+                                           "description":  "Another subject stopped eating after the neighboring enclosure was emptied.\n\nNeural Etch\nLOSS CAN STOP HUNGER."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_66",
                                            "title":  "Human Interaction",
-                                           "description":  "Generators kept compressors running for Sabatier systems producing methane for final launches.\n\nNeural Etch\nTHE OLD SYSTEM CAN FEED THE NEW ONE."
+                                           "description":  "Handlers began walking more quietly through the wing after realizing the subjects understood the sound of the restraint cages.\n\nNeural Etch\nTHEY KNOW THE SOUND."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_67",
                                            "title":  "Human Interaction",
-                                           "description":  "A technician kept one drum sealed while every other usable reserve was burned.\n\nNeural Etch\nKEEP ONE REFERENCE SAMPLE."
+                                           "description":  "A young staff member left the room before the final translation presentation had ended.\n\nNeural Etch\nLET THEM LEAVE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_68",
                                            "title":  "Human Interaction",
-                                           "description":  "The air improved only after the last engines finally stopped.\n\nNeural Etch\nOUTPUT CAN BE FAILURE ELSEWHERE."
+                                           "description":  "The research team discovered that the repeated song was not asking for comfort or rescue.\n\nNeural Etch\nHEAR WHAT THEY ACTUALLY ASK."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_69",
                                            "title":  "Human Interaction",
-                                           "description":  "The final dirty-diesel sample was found beside a dead generator, its container filled with clear water.\n\nNeural Etch\nVERIFY THE CONTENT, NOT THE LABEL."
+                                           "description":  "After the program closed, someone asked whether the recordings should be destroyed.\n\nNeural Etch\nDO NOT ERASE THE VOICES."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_70",
                                            "title":  "Human Interaction",
-                                           "description":  "CANTICLE behavior data was reused across robotics, AI, offshore labor, and human-factors programs.\n\nNeural Etch\nTRACE WHERE THE DATA GOES."
+                                           "description":  "Workers kept one drum of dirty diesel sealed so someone might someday remember how the last engines were kept alive.\n\nNeural Etch\nSAVE ONE SAMPLE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_71",
                                            "title":  "Human Interaction",
-                                           "description":  "The subjects learned enclosure routines faster than the official schedules were updated.\n\nNeural Etch\nBEHAVIOR CAN OUTRUN DOCUMENTATION."
+                                           "description":  "People stopped asking whether the fuel burned cleanly. They only asked whether the lights would come back on.\n\nNeural Etch\nGIVE THEM LIGHT FIRST."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_72",
                                            "title":  "Human Interaction",
-                                           "description":  "Signal groups became more useful than isolated commands as cognition increased.\n\nNeural Etch\nCONTEXT IMPROVES CONTROL."
+                                           "description":  "A radio host kept telling survivors to preserve paper money long after food had become more valuable than cash.\n\nNeural Etch\nPEOPLE HOLD OLD VALUE LONGEST."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_73",
                                            "title":  "Human Interaction",
-                                           "description":  "Song patterns carried recognition, warning, attachment, and refusal without human-style speech.\n\nNeural Etch\nMEANING DOES NOT REQUIRE WORDS."
+                                           "description":  "Survivors still gathered every week to trade because the market itself made the world feel less finished.\n\nNeural Etch\nKEEP A PLACE TO MEET."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_74",
                                            "title":  "Human Interaction",
-                                           "description":  "The program’s final archive retained the useful recordings after the subjects themselves were gone.\n\nNeural Etch\nARCHIVE THE COST WITH THE RESULT."
+                                           "description":  "A starving man slept beside stacks of currency worth more than anything in the world he remembered.\n\nNeural Etch\nVALUE CANNOT FEED HIM."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_75",
                                            "title":  "Human Interaction",
-                                           "description":  "Survival Dollar markets worked only while people continued agreeing the paper meant something.\n\nNeural Etch\nVALUE IS A SHARED SYSTEM."
+                                           "description":  "Old bills were kept dry and flat even after nobody agreed on what they were worth.\n\nNeural Etch\nCARE CAN OUTLIVE PURPOSE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_76",
                                            "title":  "Human Interaction",
-                                           "description":  "Bills designed to resist tearing and heat survived longer than the economy they represented.\n\nNeural Etch\nDURABILITY DOES NOT PRESERVE FUNCTION."
+                                           "description":  "People carried bright notes showing clean rivers and clear skies through cities that no longer had either.\n\nNeural Etch\nLET THEM CARRY THE PICTURE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_77",
                                            "title":  "Human Interaction",
-                                           "description":  "Abandoned currency later became nothing more than windblown material in ruined facilities.\n\nNeural Etch\nFUNCTION CAN BECOME ARTIFACT."
+                                           "description":  "A technician wrote that dirty fuel smelled like the old world and meant the engine would still start.\n\nNeural Etch\nMEMORY CAN SMELL LIKE SMOKE."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_78",
                                            "title":  "Human Interaction",
-                                           "description":  "People protected cash from fire even while lacking enough fuel to stay warm.\n\nNeural Etch\nOLD PRIORITIES CAN BLOCK CURRENT SURVIVAL."
+                                           "description":  "When the last engines stopped, someone noticed the air tasted sweeter.\n\nNeural Etch\nSILENCE CAN ALSO BE RELIEF."
                                        },
                                        {
                                            "id":  "DA_Log_Final_Entries_Caretaker:VoyageLogFragment_79",
                                            "title":  "Human Interaction",
-                                           "description":  "Currency depicting satellites and orbital stations survived in places whose inhabitants never reached orbit.\n\nNeural Etch\nTHE SYMBOL MAY ARRIVE WHERE THE PERSON DOES NOT."
+                                           "description":  "A man built his final resting place from the money he had spent years trying to save.\n\nNeural Etch\nSTAY WITH HIM AT THE END."
                                        }
                                    ]
                  },
